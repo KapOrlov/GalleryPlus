@@ -14,7 +14,7 @@
   <a href="images/filters.jpg"><img src="images/filters.jpg" width="32%" alt="Выбор фото или видео, сортировки и группировки · Filters"></a>
 </p>
 
-<p align="center"><em>Лента, альбом и фильтры с примерами снимков · Feed, album and filters with sample images</em></p>
+<p align="center"><em>Лента, альбом и фильтры с тестовыми фото · Feed, album and filters with sample photos</em></p>
 
 ## Попробуйте в галерее
 
@@ -24,11 +24,11 @@
 
 ## Как установить
 
-1. Откройте [страницу выпусков](https://github.com/KapOrlov/GalleryPlus/releases). В верхнем выпуске раскройте **Assets** и скачайте файл с окончанием **.apk**.
+1. Откройте [страницу выпусков](https://github.com/KapOrlov/GalleryPlus/releases). В первом выпуске сверху нажмите **Скачать APK**.
 2. Прочитайте [лицензию](LICENSE.md) и откройте скачанный файл. Если Android спросит, разрешите установку из этого источника.
-3. При первом запуске нажмите «Продолжить» → «Подключить телефон» и выберите, к каким фото и видео дать доступ.
+3. Откройте галерею, нажмите «Продолжить» → «Подключить телефон» и выберите, к каким фото и видео дать доступ.
 
-**Уже пользуетесь «Галереей+»?** Удалять её не нужно. Начиная с версии 0.8.8 откройте «Настройки → О приложении → Проверить обновления». Если есть новая версия, нажмите «Обновить». Галерея проверит файл и подпись, а Android попросит подтвердить установку.
+**Уже пользуетесь «Галереей+»?** Удалять её не нужно. В версии 0.8.8 и новее откройте «Настройки → О приложении → Проверить обновления». Если есть новая версия, нажмите «Обновить». Галерея проверит файл и подпись, а Android попросит подтвердить установку.
 
 ## Нашли ошибку или хотите что-то предложить?
 
@@ -69,7 +69,7 @@ Browse photos and videos from your phone and a USB drive in one feed. Choose wha
 
 ### Install or update
 
-1. Open [Releases](https://github.com/KapOrlov/GalleryPlus/releases). Expand **Assets** in the top release and download the file ending in **.apk**.
+1. Open [Releases](https://github.com/KapOrlov/GalleryPlus/releases). In the first release on the page, tap **Download for Android**.
 2. Read the [license](LICENSE.md#english) and open the downloaded file. If Android asks, allow installs from the app you used to open it.
 3. When you first open Gallery+, tap Continue → Connect phone and choose which photos and videos to share with the app.
 
