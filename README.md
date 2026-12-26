@@ -5,7 +5,7 @@
 **Бесплатная тестовая версия** · Android 10 и новее · [English](#english)
 
 <p align="center">
-  <a href="https://github.com/KapOrlov/GalleryPlus/releases/download/v0.8.9/GalleryPlus-0.8.9.apk"><img src="images/install.png" width="232" alt="Установить приложение «Галерея+» на Android · Install Gallery+ for Android"></a>
+  <a href="https://github.com/KapOrlov/GalleryPlus/releases/download/v0.8.11/GalleryPlus-0.8.11.apk"><img src="images/install.png" width="232" alt="Установить приложение «Галерея+» на Android · Install Gallery+ for Android"></a>
 </p>
 
 <p align="center">После загрузки откройте файл и подтвердите установку в Android.<br>
