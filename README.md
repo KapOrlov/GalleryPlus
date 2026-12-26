@@ -1,10 +1,17 @@
 # Галерея+ · Gallery+
 
-**[Скачать для Android](https://github.com/KapOrlov/GalleryPlus/releases)** · [English](#english)
+**Бесплатная тестовая версия** · Android 10 и новее · [English](#english)
+
+<p align="center">
+  <a href="https://github.com/KapOrlov/GalleryPlus/releases/download/v0.8.9/GalleryPlus-0.8.9.apk"><img src="images/install.png" width="232" alt="Установить Галерею+ на Android · Install Gallery+ for Android"></a>
+</p>
+
+<p align="center">После загрузки откройте файл и подтвердите установку в Android.<br>
+<a href="#как-установить">Пошаговая инструкция</a> · <a href="LICENSE.md">Лицензия</a></p>
 
 Смотрите фото и видео с телефона и флешки в одной ленте. Сами выбирайте, что в ней будет. Например, можно оставить снимки с камеры, а скриншоты и картинки из чатов скрыть. Все файлы останутся на своих местах.
 
-**Все функции бесплатны.** Это тестовая версия для Android 10 и новее. В настройках можно выбрать русский или английский язык.
+Все функции бесплатны. В настройках можно выбрать русский или английский язык.
 
 <p align="center">
   <a href="images/photos.jpg"><img src="images/photos.jpg" width="24%" alt="Лента «Снимки» с четырьмя фото в ряду · Photos feed"></a>
@@ -24,8 +31,8 @@
 
 ## Как установить
 
-1. Откройте [страницу выпусков](https://github.com/KapOrlov/GalleryPlus/releases). В первом выпуске сверху нажмите **Скачать APK**.
-2. Прочитайте [лицензию](LICENSE.md) и откройте скачанный файл. Если Android спросит, разрешите установку из этого источника.
+1. На телефоне нажмите зелёную кнопку [«Установить» вверху страницы](#галерея--gallery). Начнётся загрузка приложения.
+2. Откройте скачанный файл в «Загрузках». Если Android спросит, разрешите установку из этого источника. Вернитесь к файлу и нажмите «Установить».
 3. Откройте галерею, нажмите «Продолжить» → «Подключить телефон» и выберите, к каким фото и видео дать доступ.
 
 **Уже пользуетесь «Галереей+»?** Удалять её не нужно. В версии 0.8.8 и новее откройте «Настройки → О приложении → Проверить обновления». Если есть новая версия, нажмите «Обновить». Галерея проверит файл и подпись, а Android попросит подтвердить установку.
@@ -55,7 +62,7 @@
 
 ## English
 
-**[Download for Android](https://github.com/KapOrlov/GalleryPlus/releases)** · [Русский](#галерея--gallery)
+[Install for Android ↑](#галерея--gallery) · [Русский](#галерея--gallery)
 
 Browse photos and videos from your phone and a USB drive in one feed. Choose what appears there. You can keep camera shots in view and hide screenshots or chat images without moving or deleting any files.
 
@@ -69,8 +76,8 @@ Browse photos and videos from your phone and a USB drive in one feed. Choose wha
 
 ### Install or update
 
-1. Open [Releases](https://github.com/KapOrlov/GalleryPlus/releases). In the first release on the page, tap **Download for Android**.
-2. Read the [license](LICENSE.md#english) and open the downloaded file. If Android asks, allow installs from the app you used to open it.
+1. On your phone, tap the green [Install button at the top of this page](#галерея--gallery) to download Gallery+.
+2. Read the [license](LICENSE.md#english) and open the file in Downloads. If Android asks, allow installs from this source, then go back and tap Install.
 3. When you first open Gallery+, tap Continue → Connect phone and choose which photos and videos to share with the app.
 
 **Already using Gallery+?** Keep it installed. In version 0.8.8 or later, go to Settings → About → Check for updates. Tap Update if one is available. Gallery+ checks the file and its signature, then Android asks you to confirm.
