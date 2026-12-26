@@ -1,104 +1,116 @@
 # Галерея+ · Gallery+
 
+<div lang="ru">
+
 **Бесплатная тестовая версия** · Android 10 и новее · [English](#english)
 
 <p align="center">
-  <a href="https://github.com/KapOrlov/GalleryPlus/releases/download/v0.8.9/GalleryPlus-0.8.9.apk"><img src="images/install.png" width="232" alt="Установить Галерею+ на Android · Install Gallery+ for Android"></a>
+  <a href="https://github.com/KapOrlov/GalleryPlus/releases/download/v0.8.9/GalleryPlus-0.8.9.apk"><img src="images/install.png" width="232" alt="Установить приложение «Галерея+» на Android · Install Gallery+ for Android"></a>
 </p>
 
 <p align="center">После загрузки откройте файл и подтвердите установку в Android.<br>
 <a href="#как-установить">Пошаговая инструкция</a> · <a href="LICENSE.md">Лицензия</a></p>
 
-Смотрите фото и видео с телефона и флешки в одной ленте. Сами выбирайте, что в ней будет. Например, можно оставить снимки с камеры, а скриншоты и картинки из чатов скрыть. Все файлы останутся на своих местах.
+«Галерея+» показывает фото и видео с телефона и с флешки в одной ленте. Вы сами выбираете, какие папки в неё добавить. Например, можно скрыть скриншоты и картинки из чатов, не удаляя их с телефона.
 
 Все функции бесплатны. В настройках можно выбрать русский или английский язык.
 
 <p align="center">
-  <a href="images/photos.jpg"><img src="images/photos.jpg" width="24%" alt="Лента «Снимки» с четырьмя фото в ряду · Photos feed"></a>
+  <a href="images/photos.jpg"><img src="images/photos.jpg" width="24%" alt="Вкладка «Снимки» с четырьмя фотографиями в каждом ряду · Photos feed"></a>
   &nbsp;
   <a href="images/album.jpg"><img src="images/album.jpg" width="24%" alt="Альбом «Северный берег» с большой обложкой · Album cover"></a>
   &nbsp;
-  <a href="images/filters.jpg"><img src="images/filters.jpg" width="32%" alt="Выбор фото или видео, сортировки и группировки · Filters"></a>
+  <a href="images/filters.jpg"><img src="images/filters.jpg" width="32%" alt="Фильтры, сортировка и группировка фото и видео · Filters"></a>
 </p>
 
-<p align="center"><em>Лента, альбом и фильтры с тестовыми фото · Feed, album and filters with sample photos</em></p>
+<p align="center"><em>Лента, альбом и фильтры с тестовыми снимками · <span lang="en">Feed, album and filters with sample photos</span></em></p>
 
-## Попробуйте в галерее
+## Что можно сделать в галерее
 
-- **Уберите скриншоты из ленты.** Откройте «Настройки → Лента и альбомы → Папки ленты». Снимите отметку с папки скриншотов и нажмите «Готово».
-- **Смените обложку альбома.** Удерживайте обложку, выберите фото и подвиньте его в рамке. Масштаб можно менять двумя пальцами.
-- **Найдите самые большие ролики.** Нажмите на надпись со стрелкой над снимками, например «Дата создания ↓». Выберите «Видео», «Размер», «По убыванию» и нажмите «Применить». Фильтр работает во всех папках и альбомах. Чтобы снова видеть всё, откройте фильтры и нажмите «Сбросить» → «Применить».
+- **Убрать скриншоты из ленты.** Откройте «Настройки → Лента и альбомы → Папки ленты». Снимите галочку рядом с папкой скриншотов и нажмите «Готово».
+- **Сменить обложку альбома.** Удерживайте палец на обложке. Затем выберите фотографию и подвиньте её в рамке. Масштаб можно менять двумя пальцами.
+- **Найти видео, которые занимают больше всего места.** Нажмите на надпись со стрелкой над снимками (например, «Дата создания ↓»). Выберите «Видео», «Размер» и «По убыванию», затем нажмите «Применить». Эти настройки действуют во всех папках и альбомах. Чтобы снова видеть все фото и видео, откройте фильтры, нажмите «Сбросить», а затем «Применить».
 
 ## Как установить
 
-1. На телефоне нажмите зелёную кнопку [«Установить» вверху страницы](#галерея--gallery). Начнётся загрузка приложения.
-2. Откройте скачанный файл в «Загрузках». Если Android спросит, разрешите установку из этого источника. Вернитесь к файлу и нажмите «Установить».
-3. Откройте галерею, нажмите «Продолжить» → «Подключить телефон» и выберите, к каким фото и видео дать доступ.
+1. На телефоне нажмите зелёную кнопку «Установить» [вверху страницы](#галерея--gallery). Начнётся загрузка приложения.
+2. Откройте скачанный файл в папке «Загрузки» и нажмите «Установить». Если Android запросит разрешение на установку из этого источника, дайте его и вернитесь к установке.
+3. Запустите приложение. Нажмите «Продолжить», затем «Подключить телефон» и выберите, к каким фото и видео разрешить доступ.
 
-**Уже пользуетесь «Галереей+»?** Удалять её не нужно. В версии 0.8.8 и новее откройте «Настройки → О приложении → Проверить обновления». Если есть новая версия, нажмите «Обновить». Галерея проверит файл и подпись, а Android попросит подтвердить установку.
+**Как обновить приложение?** Удалять прежнюю версию не нужно. Если у вас установлена версия 0.8.8 или более новая, откройте «Настройки → О приложении → Проверить обновления». Если доступна новая версия, нажмите «Обновить». Галерея проверит файл и его подпись, а Android попросит подтвердить установку.
 
 ## Нашли ошибку или хотите что-то предложить?
 
-Напишите мне через «Настройки → О приложении → Написать отзыв». Если что-то пошло не так, расскажите, что хотели сделать и что увидели на экране.
+Откройте «Настройки → О приложении» и нажмите «Написать отзыв». Если что-то пошло не так, расскажите, что вы хотели сделать и что произошло.
 
-Если галерея сохранила отчёт о сбое, он останется на телефоне. В разделе «О приложении» его можно прочитать, удалить или отправить мне через Gmail.
+Если при сбое галерея создала отчёт, он хранится на телефоне. В разделе «О приложении» вы можете прочитать отчёт, удалить его или отправить мне через Gmail.
 
 <details>
-<summary>Что галерея передаёт на GitHub?</summary>
+<summary>Какие данные получает GitHub?</summary>
 
-При открытии галерея проверяет обновления не чаще раза в сутки. Автопроверку можно отключить в разделе «О приложении». Загрузка начинается, когда вы нажимаете «Обновить».
+При запуске галерея ищет обновления. Это происходит не чаще одного раза в сутки. Автоматическую проверку можно отключить в разделе «О приложении». Загрузка начнётся только после того, как вы нажмёте «Обновить».
 
-При проверке и загрузке GitHub видит ваш IP-адрес и обычные сетевые данные. Галерея не отправляет туда фото, имена файлов или отчёты о сбоях.
+Когда галерея проверяет наличие обновлений или скачивает новую версию, GitHub получает ваш IP-адрес и другие сетевые данные. Галерея не передаёт на GitHub фотографии, видео, имена файлов и отчёты о сбоях.
 
 </details>
 
 ## Как поделиться приложением
 
-Отправьте друзьям [ссылку на выпуски](https://github.com/KapOrlov/GalleryPlus/releases). Исходный код закрыт. Чтобы изменять приложение, перепродавать его или распространять сам APK, нужно письменное разрешение правообладателя. При первом запуске вы принимаете [условия лицензии](LICENSE.md).
+Отправьте друзьям [ссылку на страницу приложения](https://github.com/KapOrlov/GalleryPlus#readme). Там они смогут скачать «Галерею+» бесплатно.
+
+Исходный код приложения закрыт. Чтобы изменять приложение, перепродавать его или распространять сам файл APK, нужно письменное разрешение правообладателя. При первом запуске вы принимаете [условия лицензии](LICENSE.md).
 
 © 2026 Алексей Лунин (Экси)
 
+</div>
+
 ---
+
+<div lang="en">
 
 ## English
 
 [Install for Android ↑](#галерея--gallery) · [Русский](#галерея--gallery)
 
-Browse photos and videos from your phone and a USB drive in one feed. Choose what appears there. You can keep camera shots in view and hide screenshots or chat images without moving or deleting any files.
+Gallery+ shows photos and videos from your phone and USB drive in a single feed. You choose which folders to include. For example, you can hide screenshots and images from chats without deleting them from your phone.
 
 **All features are free.** This is a test version for Android 10 or later. Gallery+ is available in English and Russian.
 
 ### Try it out
 
-- **Hide screenshots from the feed.** Go to Settings → Feed and albums → Feed folders. Deselect your screenshots folder and tap Done.
-- **Change an album cover.** Touch and hold the cover, choose a photo and drag it into place. Pinch to zoom.
-- **Find your largest videos.** Tap the label with an arrow above the photos, such as Date created ↓. Choose Videos, Size and Descending, then tap Apply. The filter works across all folders and albums. To see everything again, reopen filters and tap Reset → Apply.
+- **Hide screenshots from your feed.** Go to Settings → Feed and albums → Feed folders. Deselect the folder that contains your screenshots and tap Done.
+- **Change an album cover.** Touch and hold the cover, choose a photo, then drag it into place. Pinch to zoom.
+- **Find the videos that take up the most space.** Tap the sort label above your photos (for example, **Date created ↓**). Choose Videos, Size and Descending, then tap Apply. These settings apply to all folders and albums. To see all your photos and videos again, open the filters, tap Reset, then tap Apply.
 
 ### Install or update
 
 1. On your phone, tap the green [Install button at the top of this page](#галерея--gallery) to download Gallery+.
-2. Read the [license](LICENSE.md#english) and open the file in Downloads. If Android asks, allow installs from this source, then go back and tap Install.
-3. When you first open Gallery+, tap Continue → Connect phone and choose which photos and videos to share with the app.
+2. Read the [license](LICENSE.md#english), open the file in Downloads and tap Install. If Android asks for permission to install apps from this source, allow it and return to the installer.
+3. Open Gallery+ and tap Continue, then Connect phone. Choose which photos and videos the app can access.
 
-**Already using Gallery+?** Keep it installed. In version 0.8.8 or later, go to Settings → About → Check for updates. Tap Update if one is available. Gallery+ checks the file and its signature, then Android asks you to confirm.
+**Already using Gallery+?** Keep it installed. In version 0.8.8 or later, go to Settings → About → Check for updates. If an update is available, tap Update. Gallery+ checks the file and its signature. Android then asks you to confirm the installation.
 
 ### Found a bug or have an idea?
 
-Go to Settings → About → Send feedback to write to me. If something went wrong, tell me what you were trying to do and what you saw.
+Go to Settings → About and tap Send feedback. If something went wrong, tell me what you were trying to do and what happened.
 
-If Gallery+ saves a crash report, it stays on your phone. In About, you can read it, delete it or choose to email it to me through Gmail.
+If Gallery+ saves a crash report, it stays on your phone. In the About section, you can read the report, delete it or send it to me through Gmail.
 
 <details>
-<summary>What does Gallery+ send to GitHub?</summary>
+<summary>What information does GitHub receive?</summary>
 
-Gallery+ checks for updates when you open it, at most once a day. You can turn automatic checks off in About. Downloads start when you tap Update.
+When you open Gallery+, it checks for updates at most once a day. You can turn off automatic checks in the About section. Downloads start only when you tap Update.
 
-During checks and downloads, GitHub receives your IP address and standard network information. Gallery+ does not send GitHub your photos, filenames or crash reports.
+When Gallery+ checks for updates or downloads a new version, GitHub receives your IP address and other network information. Gallery+ does not send GitHub your photos, videos, filenames or crash reports.
 
 </details>
 
 ### Share Gallery+
 
-Send friends the [link to the releases page](https://github.com/KapOrlov/GalleryPlus/releases). Gallery+ is closed source. Modifying the app, reselling it or distributing the APK requires written permission from the rights holder. You accept the [license terms](LICENSE.md#english) when you first open the app.
+Send friends a [link to the app page](https://github.com/KapOrlov/GalleryPlus#readme). They can download Gallery+ there for free.
+
+Gallery+ is closed source. Modifying the app, reselling it or distributing the APK requires written permission from the rights holder. You accept the [license terms](LICENSE.md#english) when you first open the app.
 
 © 2026 Alexey Lunin (Exi)
+
+</div>
