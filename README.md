@@ -11,7 +11,7 @@
 <p align="center">После загрузки откройте файл и подтвердите установку в Android.<br>
 <a href="#как-установить">Пошаговая инструкция</a> · <a href="LICENSE.md">Лицензия</a></p>
 
-«Галерея+» показывает фото и видео с телефона и с флешки в одной ленте. Вы сами выбираете, какие папки в неё добавить. Например, можно скрыть скриншоты и картинки из чатов, не удаляя их с телефона.
+«Галерея+» показывает фото и видео из памяти устройства и с внешних накопителей в одной ленте. Вы сами выбираете, какие папки в неё добавить. Например, можно скрыть скриншоты и картинки из чатов, не удаляя сами файлы.
 
 Все функции бесплатны. В настройках можно выбрать русский или английский язык.
 
@@ -27,15 +27,16 @@
 
 ## Что можно сделать в галерее
 
+- **Открыть фото и видео с внешнего накопителя.** Подойдёт SSD, жёсткий диск (HDD) или другой накопитель, если Android может читать с него файлы. Выберите папку на накопителе и разрешите галерее доступ к ней.
 - **Убрать скриншоты из ленты.** Откройте «Настройки → Лента и альбомы → Папки ленты». Снимите галочку рядом с папкой скриншотов и нажмите «Готово».
 - **Сменить обложку альбома.** Удерживайте палец на обложке. Затем выберите фотографию и подвиньте её в рамке. Масштаб можно менять двумя пальцами.
 - **Найти видео, которые занимают больше всего места.** Нажмите на надпись со стрелкой над снимками (например, «Дата создания ↓»). Выберите «Видео», «Размер» и «По убыванию», затем нажмите «Применить». Эти настройки действуют во всех папках и альбомах. Чтобы снова видеть все фото и видео, откройте фильтры, нажмите «Сбросить», а затем «Применить».
 
 ## Как установить
 
-1. На телефоне нажмите зелёную кнопку «Установить» [вверху страницы](#галерея--gallery). Начнётся загрузка приложения.
+1. Нажмите зелёную кнопку «Установить» [вверху страницы](#галерея--gallery). Начнётся загрузка приложения.
 2. Откройте скачанный файл в папке «Загрузки» и нажмите «Установить». Если Android запросит разрешение на установку из этого источника, дайте его и вернитесь к установке.
-3. Запустите приложение. Нажмите «Продолжить», затем «Подключить телефон» и выберите, к каким фото и видео разрешить доступ.
+3. Запустите приложение, нажмите «Продолжить» и следуйте подсказкам на экране, чтобы разрешить доступ к нужным фото и видео.
 
 **Как обновить приложение?** Удалять прежнюю версию не нужно. Если у вас установлена версия 0.8.8 или более новая, откройте «Настройки → О приложении → Проверить обновления». Если доступна новая версия, нажмите «Обновить». Галерея проверит файл и его подпись, а Android попросит подтвердить установку.
 
@@ -43,7 +44,7 @@
 
 Откройте «Настройки → О приложении» и нажмите «Написать отзыв». Если что-то пошло не так, расскажите, что вы хотели сделать и что произошло.
 
-Если при сбое галерея создала отчёт, он хранится на телефоне. В разделе «О приложении» вы можете прочитать отчёт, удалить его или отправить мне через Gmail.
+Если при сбое галерея создала отчёт, он хранится на устройстве. В разделе «О приложении» вы можете прочитать отчёт, удалить его или отправить мне через Gmail.
 
 <details>
 <summary>Какие данные получает GitHub?</summary>
@@ -72,21 +73,22 @@
 
 [Install for Android ↑](#галерея--gallery) · [Русский](#галерея--gallery)
 
-Gallery+ shows photos and videos from your phone and USB drive in a single feed. You choose which folders to include. For example, you can hide screenshots and images from chats without deleting them from your phone.
+Gallery+ brings photos and videos from your device and external drives together in one feed. You choose which folders to include. For example, you can hide screenshots and images from chats without deleting them from your device.
 
 **All features are free.** This is a test version for Android 10 or later. Gallery+ is available in English and Russian.
 
 ### Try it out
 
+- **Browse photos and videos on an external drive.** You can use an SSD, a hard disk drive (HDD) or any other drive your Android device can read. Choose a folder on the drive and give Gallery+ access to it.
 - **Hide screenshots from your feed.** Go to Settings → Feed and albums → Feed folders. Deselect the folder that contains your screenshots and tap Done.
 - **Change an album cover.** Touch and hold the cover, choose a photo, then drag it into place. Pinch to zoom.
 - **Find the videos that take up the most space.** Tap the sort label above your photos (for example, **Date created ↓**). Choose Videos, Size and Descending, then tap Apply. These settings apply to all folders and albums. To see all your photos and videos again, open the filters, tap Reset, then tap Apply.
 
 ### Install or update
 
-1. On your phone, tap the green [Install button at the top of this page](#галерея--gallery) to download Gallery+.
+1. Tap the green [Install button at the top of this page](#галерея--gallery) to download Gallery+.
 2. Read the [license](LICENSE.md#english), open the file in Downloads and tap Install. If Android asks for permission to install apps from this source, allow it and return to the installer.
-3. Open Gallery+ and tap Continue, then Connect phone. Choose which photos and videos the app can access.
+3. Open Gallery+, tap Continue and follow the prompts to choose which photos and videos the app can access.
 
 **Already using Gallery+?** Keep it installed. In version 0.8.8 or later, go to Settings → About → Check for updates. If an update is available, tap Update. Gallery+ checks the file and its signature. Android then asks you to confirm the installation.
 
@@ -94,7 +96,7 @@ Gallery+ shows photos and videos from your phone and USB drive in a single feed.
 
 Go to Settings → About and tap Send feedback. If something went wrong, tell me what you were trying to do and what happened.
 
-If Gallery+ saves a crash report, it stays on your phone. In the About section, you can read the report, delete it or send it to me through Gmail.
+If Gallery+ saves a crash report, it stays on your device. In the About section, you can read the report, delete it or send it to me through Gmail.
 
 <details>
 <summary>What information does GitHub receive?</summary>
