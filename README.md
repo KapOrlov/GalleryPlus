@@ -2,6 +2,12 @@
 
 **Бесплатная тестовая версия для Android 10 и новее.** Просматривайте фото и видео на телефоне и подключённых накопителях, выбирайте папки для ленты и настраивайте альбомы. Доступны русский и английский языки.
 
+### Лицензия
+
+© 2026 Алексей Лунин (Экси). «Галерея+» — бесплатное приложение с закрытым исходным кодом. Можно пользоваться всеми функциями и делиться [ссылкой на выпуски](https://github.com/KapOrlov/GalleryPlus/releases). Для изменения приложения, перепродажи или распространения APK нужно письменное разрешение правообладателя.
+
+Перед установкой прочитайте [полные условия лицензии](LICENSE.md). Первый запуск полученной на этих условиях копии означает их принятие.
+
 ### Установка и обновления
 
 Откройте раздел **Releases**, выберите свежую тестовую версию и скачайте файл **GalleryPlus-…apk** из списка **Assets**. Для установки может потребоваться разрешение Android на установку из выбранного источника. При обновлении оставьте предыдущую версию установленной.
@@ -17,6 +23,12 @@
 ---
 
 **Free test build for Android 10 or later.** Browse photos and videos on your phone and connected drives, choose feed folders and customize your albums. Available in Russian and English.
+
+### License
+
+© 2026 Alexey Lunin (Exi). Gallery+ is closed-source freeware. You can use all features and share the [official releases link](https://github.com/KapOrlov/GalleryPlus/releases). Modifying the app, reselling it or distributing the APK requires written permission from the rights holder.
+
+Read the [full license terms](LICENSE.md#english) before installation. You accept them when you first launch a copy obtained under these terms.
 
 ### Install and update
 
