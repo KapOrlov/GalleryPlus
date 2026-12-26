@@ -1,43 +1,97 @@
 # Галерея+ · Gallery+
 
-**Бесплатная тестовая версия для Android 10 и новее.** Просматривайте фото и видео на телефоне и подключённых накопителях, выбирайте папки для ленты и настраивайте альбомы. Доступны русский и английский языки.
+**[Скачать для Android](https://github.com/KapOrlov/GalleryPlus/releases)** · [English](#english)
 
-### Лицензия
+Смотрите фото и видео с телефона и флешки в одной ленте. Сами выбирайте, что в ней будет. Например, можно оставить снимки с камеры, а скриншоты и картинки из чатов скрыть. Все файлы останутся на своих местах.
 
-© 2026 Алексей Лунин (Экси). «Галерея+» — бесплатное приложение с закрытым исходным кодом. Можно пользоваться всеми функциями и делиться [ссылкой на выпуски](https://github.com/KapOrlov/GalleryPlus/releases). Для изменения приложения, перепродажи или распространения APK нужно письменное разрешение правообладателя.
+**Все функции бесплатны.** Это тестовая версия для Android 10 и новее. В настройках можно выбрать русский или английский язык.
 
-Перед установкой прочитайте [полные условия лицензии](LICENSE.md). Первый запуск полученной на этих условиях копии означает их принятие.
+<p align="center">
+  <a href="images/photos.jpg"><img src="images/photos.jpg" width="24%" alt="Лента «Снимки» с четырьмя фото в ряду · Photos feed"></a>
+  &nbsp;
+  <a href="images/album.jpg"><img src="images/album.jpg" width="24%" alt="Альбом «Северный берег» с большой обложкой · Album cover"></a>
+  &nbsp;
+  <a href="images/filters.jpg"><img src="images/filters.jpg" width="32%" alt="Выбор фото или видео, сортировки и группировки · Filters"></a>
+</p>
 
-### Установка и обновления
+<p align="center"><em>Лента, альбом и фильтры с примерами снимков · Feed, album and filters with sample images</em></p>
 
-Откройте раздел **Releases**, выберите свежую тестовую версию и скачайте файл **GalleryPlus-…apk** из списка **Assets**. Для установки может потребоваться разрешение Android на установку из выбранного источника. При обновлении оставьте предыдущую версию установленной.
+## Попробуйте в галерее
 
-С версии 0.8.8 галерея проверяет новые выпуски на GitHub при открытии, не чаще одного раза в сутки. В **Настройки → О приложении** можно отключить автоматическую проверку или запустить её вручную. Загрузка начинается только по вашему выбору. Перед установкой приложение проверяет файл и его подпись.
+- **Уберите скриншоты из ленты.** Откройте «Настройки → Лента и альбомы → Папки ленты». Снимите отметку с папки скриншотов и нажмите «Готово».
+- **Смените обложку альбома.** Удерживайте обложку, выберите фото и подвиньте его в рамке. Масштаб можно менять двумя пальцами.
+- **Найдите самые большие ролики.** Нажмите на надпись со стрелкой над снимками, например «Дата создания ↓». Выберите «Видео», «Размер», «По убыванию» и нажмите «Применить». Фильтр работает во всех папках и альбомах. Чтобы снова видеть всё, откройте фильтры и нажмите «Сбросить» → «Применить».
 
-### Обратная связь и данные
+## Как установить
 
-Все функции бесплатны. Будем рады отзывам. Если вы обнаружили ошибку, напишите, что делали, чего ожидали и что произошло. В **О приложении** можно написать автору и просмотреть последний локальный отчёт о сбое. Отчёт можно удалить или открыть в Gmail и отправить по своему решению.
+1. Откройте [страницу выпусков](https://github.com/KapOrlov/GalleryPlus/releases). В верхнем выпуске раскройте **Assets** и скачайте файл с окончанием **.apk**.
+2. Прочитайте [лицензию](LICENSE.md) и откройте скачанный файл. Если Android спросит, разрешите установку из этого источника.
+3. При первом запуске нажмите «Продолжить» → «Подключить телефон» и выберите, к каким фото и видео дать доступ.
 
-Для проверки версий и загрузки APK приложение обращается к GitHub. При этих запросах GitHub получает обычные сетевые данные, включая IP-адрес. Фотографии, имена файлов и отчёты о сбоях в запросы не входят. В этом репозитории размещаются описания и готовые сборки.
+**Уже пользуетесь «Галереей+»?** Удалять её не нужно. Начиная с версии 0.8.8 откройте «Настройки → О приложении → Проверить обновления». Если есть новая версия, нажмите «Обновить». Галерея проверит файл и подпись, а Android попросит подтвердить установку.
+
+## Нашли ошибку или хотите что-то предложить?
+
+Напишите мне через «Настройки → О приложении → Написать отзыв». Если что-то пошло не так, расскажите, что хотели сделать и что увидели на экране.
+
+Если галерея сохранила отчёт о сбое, он останется на телефоне. В разделе «О приложении» его можно прочитать, удалить или отправить мне через Gmail.
+
+<details>
+<summary>Что галерея передаёт на GitHub?</summary>
+
+При открытии галерея проверяет обновления не чаще раза в сутки. Автопроверку можно отключить в разделе «О приложении». Загрузка начинается, когда вы нажимаете «Обновить».
+
+При проверке и загрузке GitHub видит ваш IP-адрес и обычные сетевые данные. Галерея не отправляет туда фото, имена файлов или отчёты о сбоях.
+
+</details>
+
+## Как поделиться приложением
+
+Отправьте друзьям [ссылку на выпуски](https://github.com/KapOrlov/GalleryPlus/releases). Исходный код закрыт. Чтобы изменять приложение, перепродавать его или распространять сам APK, нужно письменное разрешение правообладателя. При первом запуске вы принимаете [условия лицензии](LICENSE.md).
+
+© 2026 Алексей Лунин (Экси)
 
 ---
 
-**Free test build for Android 10 or later.** Browse photos and videos on your phone and connected drives, choose feed folders and customize your albums. Available in Russian and English.
+## English
 
-### License
+**[Download for Android](https://github.com/KapOrlov/GalleryPlus/releases)** · [Русский](#галерея--gallery)
 
-© 2026 Alexey Lunin (Exi). Gallery+ is closed-source freeware. You can use all features and share the [official releases link](https://github.com/KapOrlov/GalleryPlus/releases). Modifying the app, reselling it or distributing the APK requires written permission from the rights holder.
+Browse photos and videos from your phone and a USB drive in one feed. Choose what appears there. You can keep camera shots in view and hide screenshots or chat images without moving or deleting any files.
 
-Read the [full license terms](LICENSE.md#english) before installation. You accept them when you first launch a copy obtained under these terms.
+**All features are free.** This is a test version for Android 10 or later. Gallery+ is available in English and Russian.
 
-### Install and update
+### Try it out
 
-Open **Releases** and choose the newest test build. Download **GalleryPlus-…apk** under **Assets**. Android may ask you to allow installation from the selected source. Keep the previous version installed when updating.
+- **Hide screenshots from the feed.** Go to Settings → Feed and albums → Feed folders. Deselect your screenshots folder and tap Done.
+- **Change an album cover.** Touch and hold the cover, choose a photo and drag it into place. Pinch to zoom.
+- **Find your largest videos.** Tap the label with an arrow above the photos, such as Date created ↓. Choose Videos, Size and Descending, then tap Apply. The filter works across all folders and albums. To see everything again, reopen filters and tap Reset → Apply.
 
-Starting with 0.8.8, Gallery+ checks GitHub when opened, at most once a day. In **Settings → About**, turn off automatic checks or run a manual check. Downloads start only when you choose to update. The app verifies the file and its signature before installation.
+### Install or update
 
-### Feedback and data
+1. Open [Releases](https://github.com/KapOrlov/GalleryPlus/releases). Expand **Assets** in the top release and download the file ending in **.apk**.
+2. Read the [license](LICENSE.md#english) and open the downloaded file. If Android asks, allow installs from the app you used to open it.
+3. When you first open Gallery+, tap Continue → Connect phone and choose which photos and videos to share with the app.
 
-All features are free. Feedback is welcome. When reporting an issue, describe what you did, what you expected and what happened. In **About**, contact the developer or review the last local crash report. You can delete the report or open it in Gmail and decide whether to send it.
+**Already using Gallery+?** Keep it installed. In version 0.8.8 or later, go to Settings → About → Check for updates. Tap Update if one is available. Gallery+ checks the file and its signature, then Android asks you to confirm.
 
-Gallery+ contacts GitHub to check for releases and download the APK. GitHub receives ordinary network information, including your IP address. These requests contain no photos, filenames or crash reports. This repository hosts descriptions and installable builds.
+### Found a bug or have an idea?
+
+Go to Settings → About → Send feedback to write to me. If something went wrong, tell me what you were trying to do and what you saw.
+
+If Gallery+ saves a crash report, it stays on your phone. In About, you can read it, delete it or choose to email it to me through Gmail.
+
+<details>
+<summary>What does Gallery+ send to GitHub?</summary>
+
+Gallery+ checks for updates when you open it, at most once a day. You can turn automatic checks off in About. Downloads start when you tap Update.
+
+During checks and downloads, GitHub receives your IP address and standard network information. Gallery+ does not send GitHub your photos, filenames or crash reports.
+
+</details>
+
+### Share Gallery+
+
+Send friends the [link to the releases page](https://github.com/KapOrlov/GalleryPlus/releases). Gallery+ is closed source. Modifying the app, reselling it or distributing the APK requires written permission from the rights holder. You accept the [license terms](LICENSE.md#english) when you first open the app.
+
+© 2026 Alexey Lunin (Exi)
