@@ -1,16 +1,16 @@
 # Галерея+ · Gallery+
 
-**Бесплатная галерея для Android 10 и новее** · [English](#english) · [Что нового](#что-нового-в-096) · [Отзывы](#обратная-связь)
+**Бесплатная галерея для Android 10 и новее** · [English](#english) · [Что нового](#что-нового-в-0981) · [Отзывы](#обратная-связь)
 
 Снимки с последних выходных лежат на смартфоне, а семейный архив за десять лет — на внешнем диске. «Галерея+» показывает их в одной ленте. Подключите накопитель и выберите нужные папки. Копировать весь архив на устройство не придётся.
 
 <p align="center">
-  <a href="https://github.com/KapOrlov/GalleryPlus/releases/download/v0.9.0/GalleryPlus-0.9.0.apk"><img src="images/install.png" width="232" alt="Установить Галерею+ для Android · Install Gallery+ for Android"></a>
+  <a href="https://github.com/KapOrlov/GalleryPlus/releases/download/v0.9.8.1/GalleryPlus-0.9.8.1.apk"><img src="images/install.png" width="232" alt="Установить Галерею+ для Android · Install Gallery+ for Android"></a>
 </p>
 
-<p align="center"><strong>Основная версия 0.9.0</strong> · <a href="#установка-и-обновления">Как установить</a> · <a href="https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.7">Бета-версия 0.9.7</a></p>
+<p align="center"><strong>Стабильная версия 0.9.8.1</strong> · <a href="#установка-и-обновления">Как установить</a> · <a href="https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.8.1">О выпуске</a></p>
 
-Приложение ещё тестируется. Все функции бесплатны. В основной версии можно смотреть, сортировать и переносить фото и видео. В бете уже можно попробовать зашифрованные папки и перенос на другое устройство.
+Все функции бесплатны. Зашифрованные папки теперь доступны в стабильной версии. Включите их в настройках, если хотите хранить личные снимки отдельно от обычной ленты.
 
 <p align="center">
   <a href="images/photos.jpg"><img src="images/photos.jpg" width="24%" alt="Лента снимков по датам · Photos by date"></a>
@@ -50,19 +50,19 @@
 
 </details>
 
-## Что нового в 0.9.6
+## Что нового в 0.9.8.1
 
-**Фото и видео можно вернуть в «Загрузки» и их подпапки.** Раньше восстановление могло остановиться на первом файле, хотя в скрытой папке открывалась вся подборка. Мы изменили способ записи в Download. Исправление действует и для файлов, скрытых до обновления.
+**Зажмите зашифрованную папку, чтобы управлять всем альбомом.** Можно перенести папку на другой накопитель с сохранением шифрования, вернуть её содержимое в обычную галерею или навсегда удалить папку. При переносе «Галерея+» проверяет копию перед удалением исходной папки.
 
-Команда «В исходные папки» возвращает каждый файл на прежнее место. Вариант «В память устройства» собирает снимки в Pictures/GalleryPlus, а видео в Movies/GalleryPlus. Если имя занято, галерея добавит номер. Скрытая копия удаляется только после проверки восстановленного файла.
+**Сохраните доступ на случай переустановки.** Можно выгрузить ключ одной папки или все ключи в один файл с отдельным паролем. Это работает и для папок с PIN-кодом. Ключи и сами снимки хранятся отдельно.
 
-[Подробнее о выпуске и всей серии 0.9](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.6) · [История версий](https://github.com/KapOrlov/GalleryPlus/releases)
+[Описание стабильного выпуска](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.8.1) · [История версий](https://github.com/KapOrlov/GalleryPlus/releases)
 
-## Зашифрованные папки в бете
+## Зашифрованные папки
 
 Можно завести несколько закрытых альбомов на устройстве или внешнем накопителе. У каждого свой пароль или PIN-код. Биометрию можно добавить как вторую проверку. Внутри доступны просмотр свайпами, групповой выбор, перенос, восстановление и отправка копий.
 
-> **Пока проверяйте эту функцию на копиях.** При скрытии галерея удаляет оригинал без корзины после проверки зашифрованной копии. Другие экземпляры файла могут остаться в облаке, в чатах или в обычной галерее. Команда «Проверить открытые копии» ищет точные совпадения среди доступных файлов и ничего не удаляет.
+> **Сохраните резервные копии важных файлов.** При скрытии «Галерея+» проверяет зашифрованную копию и удаляет оригинал без корзины. Если системная галерея показывает снимки из облака, они могут остаться видимыми. Команда «Проверить открытые копии» ищет точные совпадения среди доступных локальных файлов. Она ничего не удаляет.
 
 <details>
 <summary><strong>Как открыть скрытый раздел и добавить файлы</strong></summary>
@@ -78,16 +78,16 @@
 <details>
 <summary><strong>Что сохранить на случай потери устройства</strong></summary>
 
-В настройках скрытой папки есть раздел «Резервная копия и доступ». Для экспорта нужен пароль папки длиной от 12 знаков. Короткий PIN удобнее вводить, но с ним экспорт недоступен.
+Для одной папки откройте «Настройки папки → Резервная копия и доступ → Выгрузить ключ». Для всех папок подключите внешние накопители и нажмите «Выгрузить все ключи» в скрытом разделе. Задайте файлу отдельный пароль длиной от 12 знаков и по очереди войдите в каждую папку.
 
 | Где хранятся файлы | Что понадобится для восстановления |
 | --- | --- |
-| В памяти устройства | Пароль папки, файл доступа .gpr и зашифрованная копия .gpb, заранее сохранённая вне устройства |
-| На внешнем накопителе | Пароль папки, файл доступа .gpr и сам диск с данными |
+| В памяти устройства | Файл ключей .gpr, пароль к нему и зашифрованная копия .gpb каждой папки, заранее сохранённая вне устройства |
+| На внешнем накопителе | Файл ключей .gpr, пароль к нему и диск с зашифрованной папкой |
 
-Храните файл доступа отдельно от данных и пароля. Тот, у кого есть все три части, сможет открыть папку без старого устройства и его биометрии. Если пароль забыт, сбросить его с сохранением доступа нельзя. После добавления снимков обновите .gpb, а после смены пароля создайте оба файла заново.
+В файле ключей нет снимков. Храните его отдельно от данных и пароля. Обновляйте .gpb при изменении содержимого папки. При создании новых папок или переносе с устройства на внешний диск и обратно выгрузите ключи заново. Смена PIN-кода не отзывает старые ключи.
 
-На другом устройстве с версией 0.9.5 или новее в скрытом разделе выберите «Восстановить доступ». Если прежнее доверенное устройство под рукой, для внешней папки можно добавить новое устройство по QR-коду. Для защиты от поломки диска всё равно нужна отдельная копия данных.
+На другом устройстве установите актуальную версию, включите скрытый раздел и выберите «Восстановить доступ». Укажите .gpb или папку на диске, затем .gpr. Введите пароль файла и выберите нужную папку. Для старого файла доступа используйте прежний пароль папки. Для внешнего диска также можно добавить доверенное устройство по QR-коду.
 
 </details>
 
@@ -102,13 +102,13 @@
 
 ## Установка и обновления
 
-Скачайте APK по зелёной кнопке вверху или со [страницы бета-версии](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.7). Откройте его в «Загрузках» и подтвердите установку. Если Android запросит разрешение на установку из этого источника, его можно отозвать после установки.
+Нажмите зелёную кнопку «Установить» вверху страницы или [скачайте APK напрямую](https://github.com/KapOrlov/GalleryPlus/releases/download/v0.9.8.1/GalleryPlus-0.9.8.1.apk). Откройте скачанный файл и подтвердите установку. Если Android запросит разрешение на установку из этого источника, после установки его можно отозвать.
 
 **Обновляйте поверх текущей версии.** Удаление приложения или очистка его данных могут лишить вас доступа к зашифрованным файлам.
 
-- Для перехода с 0.9.0 на бету понадобится APK бета-версии.
-- В версиях от 0.9.1 откройте «Настройки → О приложении», включите «Получать бета-версии» и нажмите «Проверить обновления».
-- Отключение бета-обновлений оставляет установленную версию на месте. Следующее предложение появится, когда выйдет более новая основная версия.
+- Если вы устанавливаете APK с этой страницы, вы сразу получите 0.9.8.1.
+- При обновлении из приложения версии 0.9.0–0.9.7 сначала предложат переходную версию 0.9.8. После её установки откройте «Настройки → О приложении» и ещё раз нажмите «Проверить обновления».
+- Стабильные обновления доступны всем. Переключатель «Получать бета-версии» нужен только для раннего доступа к новым функциям.
 
 По умолчанию галерея использует язык системы. Русский или английский можно выбрать вручную в настройках.
 
@@ -126,11 +126,11 @@
 
 ## English
 
-**Gallery+ is a free gallery for Android 10 and later.** · [Русский](#галерея--gallery) · [Download 0.9.0](https://github.com/KapOrlov/GalleryPlus/releases/download/v0.9.0/GalleryPlus-0.9.0.apk) · [Get the 0.9.7 beta](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.7)
+**Gallery+ is free for Android 10 and later.** · [Русский](#галерея--gallery) · [Download stable 0.9.8.1](https://github.com/KapOrlov/GalleryPlus/releases/download/v0.9.8.1/GalleryPlus-0.9.8.1.apk) · [Release notes](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.8.1)
 
 Your recent photos might be on your phone and years of family videos on an external drive. Gallery+ brings them into one timeline. Connect the drive and choose the folders you want to see. You can browse the archive without copying it to your device.
 
-Gallery+ is still in testing. All features are free. The main version lets you browse, sort and move photos and videos. The beta adds encrypted folders and recovery on another device.
+All features are free. Encrypted folders are now available in the stable release. Turn them on in Settings to keep private photos separate from your regular gallery.
 
 ### Your library
 
@@ -160,19 +160,19 @@ Copying leaves the originals in place. When moving files between drives, Gallery
 
 </details>
 
-### What changed in 0.9.6
+### What’s new in 0.9.8.1
 
-**Restore photos and videos to Downloads and its subfolders.** Previously, a batch could stop at the very first file even though every item in the hidden folder opened correctly. We changed how Gallery+ writes to Downloads. The fix applies to files hidden before this update too.
+**Press and hold an encrypted folder to manage the whole album.** Move it to another drive while keeping it encrypted, restore its contents to your regular gallery or permanently delete the folder. Gallery+ verifies the copy before removing the original folder during a move.
 
-Choose **Original folders** to return files to their previous locations. **On this device** sends photos to Pictures/GalleryPlus and videos to Movies/GalleryPlus. Gallery+ adds a number if a name is taken and verifies the restored file before removing its hidden copy.
+**Keep access after reinstalling.** Export one key or all your keys to a single file with its own password. This works for PIN-protected folders too. Keys and media are stored separately.
 
-[What’s new across the 0.9 series](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.6) · [Release history](https://github.com/KapOrlov/GalleryPlus/releases)
+[Stable release notes](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.8.1) · [Release history](https://github.com/KapOrlov/GalleryPlus/releases)
 
-### Encrypted folders in the beta
+### Encrypted folders
 
 Create separate albums on your device or on an external drive. Each has its own password or PIN. You can add biometrics as a second step. Swipe through photos, move and restore batches, or share copies.
 
-> **Test with copies for now.** When you hide a file, Gallery+ verifies its encrypted copy and permanently deletes the original without using the trash. Other copies may still exist in chats, cloud storage or your regular gallery. The **Check for public copies** tool looks for identical files it can access and never deletes anything.
+> **Keep backups of important files.** When you hide a file, Gallery+ verifies the encrypted copy and permanently deletes the original. Your system gallery may still show cloud copies. **Check for public copies** looks for identical local files it can access. It never deletes anything.
 
 <details>
 <summary><strong>Open the hidden section and add files</strong></summary>
@@ -188,16 +188,16 @@ The hidden section may show names saved on this device before you unlock a folde
 <details>
 <summary><strong>Prepare for a lost device</strong></summary>
 
-Open Backup and recovery in the hidden folder settings. Export requires a folder password of at least 12 characters. A short PIN is easier to enter but does not support export.
+For one folder, go to Folder settings → Backup and recovery → Export key. To export all keys, connect your drives and choose Export all keys in Encrypted folders. Set a separate file password of at least 12 characters and unlock each folder in turn.
 
 | Storage | What you need to recover the folder |
 | --- | --- |
-| Device storage | Folder password, .gpr recovery file and a .gpb encrypted backup saved off the device beforehand |
-| External storage | Folder password, .gpr recovery file and the drive with the encrypted data |
+| Device storage | The .gpr key file, its password and a .gpb encrypted backup of each folder saved off the device in advance |
+| External storage | The .gpr key file, its password and the drive with the encrypted folder |
 
-Keep the recovery file separate from the password and data. Anyone with all three can open the folder without your old device or its biometrics. A forgotten password cannot be reset while keeping access. Update the .gpb backup after adding files. Create both files again after changing the password.
+The key file contains no photos. Keep it separate from the password and the data. Update each .gpb backup when the contents change. Export your keys again after adding folders or moving them between the device and a drive. Changing your PIN does not revoke previous exports.
 
-On the other device running 0.9.5 or later, choose Restore access in the hidden section. For an external folder, a trusted device can also approve another one by QR code. Keep a separate backup of your data in case the drive fails.
+On another device, install the current version, enable encrypted folders and choose Restore access. Select the .gpb backup or the folder on your drive, then select the .gpr file. Enter the file password and choose the matching folder. For older recovery files, use the original folder password. You can also authorize another device by QR code for an external drive.
 
 </details>
 
@@ -212,13 +212,13 @@ Preparing encrypted temporary copies requires free space. The folder locks befor
 
 ### Installation and updates
 
-Use the main download above or the APK on the [beta release page](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.7). Open the APK in Downloads and confirm installation. If Android asks for permission to install from this source, you can revoke it afterwards.
+Use the green install button above or [download the APK directly](https://github.com/KapOrlov/GalleryPlus/releases/download/v0.9.8.1/GalleryPlus-0.9.8.1.apk). Open the file and confirm installation. If Android asks for permission to install from this source, you can revoke it afterwards.
 
 **Install updates over your current version.** Uninstalling or clearing app data can cut off access to encrypted files.
 
-- From 0.9.0, install the beta APK to switch channels.
-- From 0.9.1 onwards, turn on Settings → About → Get beta updates, then tap Check for updates.
-- Turning beta updates off keeps your installed version until a newer main release is available.
+- The APK on this page takes you directly to 0.9.8.1.
+- From versions 0.9.0 through 0.9.7, the in-app updater offers 0.9.8 first. Install it, then go to Settings → About → Check for updates once more.
+- Everyone receives stable updates. Turn on Get beta updates only if you want to try new features early.
 
 Gallery+ follows your system language. You can also choose English or Russian in Settings.
 
