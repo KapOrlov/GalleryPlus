@@ -8,7 +8,7 @@
   <a href="https://github.com/KapOrlov/GalleryPlus/releases/download/v0.9.0/GalleryPlus-0.9.0.apk"><img src="images/install.png" width="232" alt="Установить Галерею+ для Android · Install Gallery+ for Android"></a>
 </p>
 
-<p align="center"><strong>Основная версия 0.9.0</strong> · <a href="#установка-и-обновления">Как установить</a> · <a href="https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.6">Бета-версия 0.9.6</a></p>
+<p align="center"><strong>Основная версия 0.9.0</strong> · <a href="#установка-и-обновления">Как установить</a> · <a href="https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.7">Бета-версия 0.9.7</a></p>
 
 Приложение ещё тестируется. Все функции бесплатны. В основной версии можно смотреть, сортировать и переносить фото и видео. В бете уже можно попробовать зашифрованные папки и перенос на другое устройство.
 
@@ -102,7 +102,7 @@
 
 ## Установка и обновления
 
-Скачайте APK по зелёной кнопке вверху или со [страницы бета-версии](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.6). Откройте его в «Загрузках» и подтвердите установку. Если Android запросит разрешение на установку из этого источника, его можно отозвать после установки.
+Скачайте APK по зелёной кнопке вверху или со [страницы бета-версии](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.7). Откройте его в «Загрузках» и подтвердите установку. Если Android запросит разрешение на установку из этого источника, его можно отозвать после установки.
 
 **Обновляйте поверх текущей версии.** Удаление приложения или очистка его данных могут лишить вас доступа к зашифрованным файлам.
 
@@ -126,7 +126,7 @@
 
 ## English
 
-**Gallery+ is a free gallery for Android 10 and later.** · [Русский](#галерея--gallery) · [Download 0.9.0](https://github.com/KapOrlov/GalleryPlus/releases/download/v0.9.0/GalleryPlus-0.9.0.apk) · [Get the 0.9.6 beta](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.6)
+**Gallery+ is a free gallery for Android 10 and later.** · [Русский](#галерея--gallery) · [Download 0.9.0](https://github.com/KapOrlov/GalleryPlus/releases/download/v0.9.0/GalleryPlus-0.9.0.apk) · [Get the 0.9.7 beta](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.7)
 
 Your recent photos might be on your phone and years of family videos on an external drive. Gallery+ brings them into one timeline. Connect the drive and choose the folders you want to see. You can browse the archive without copying it to your device.
 
@@ -212,7 +212,7 @@ Preparing encrypted temporary copies requires free space. The folder locks befor
 
 ### Installation and updates
 
-Use the main download above or the APK on the [beta release page](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.6). Open the APK in Downloads and confirm installation. If Android asks for permission to install from this source, you can revoke it afterwards.
+Use the main download above or the APK on the [beta release page](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.7). Open the APK in Downloads and confirm installation. If Android asks for permission to install from this source, you can revoke it afterwards.
 
 **Install updates over your current version.** Uninstalling or clearing app data can cut off access to encrypted files.
 
