@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">Кнопка загружает версию <strong>0.9.0</strong> для Android.<br>
-<a href="#как-установить">Как установить</a> · <a href="#бета-версия-093">Что нового в бете 0.9.3</a> · <a href="LICENSE.md">Лицензия</a></p>
+<a href="#как-установить">Как установить</a> · <a href="#бета-версия-092">Что нового в бете 0.9.2</a> · <a href="LICENSE.md">Лицензия</a></p>
 
 <p align="center">
   <a href="images/photos.jpg"><img src="images/photos.jpg" width="24%" alt="Вкладка «Снимки» с четырьмя фотографиями в каждом ряду · Photos feed"></a>
@@ -77,19 +77,9 @@
 
 **Как обновиться?** Начиная с 0.8.8 откройте «Настройки → О приложении → Проверить обновления». Если доступна новая версия, нажмите «Обновить». Галерея проверит файл и его подпись, а Android попросит подтвердить установку. Удалять приложение не нужно.
 
-## Бета-версия 0.9.3
+## Бета-версия 0.9.2
 
-В [бета-версии 0.9.3](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.3) можно убрать повторный запрос Android при отправке фото и видео в корзину.
-
-**Как убрать повторный запрос**
-
-На Android 12 и новее откройте в Галерее+ **«Настройки → Управление медиафайлами»**. В открывшихся настройках Android разрешите доступ для Галереи+. Вернитесь в приложение. Переключатель покажет, выдан ли доступ.
-
-Это разрешение позволяет изменять и удалять медиафайлы без повторных системных запросов. Перед удалением Галерея+ по-прежнему попросит подтверждение. Отозвать доступ можно там же. На Android 10 и 11 такого переключателя нет.
-
-**Зашифрованные папки**
-
-Зашифрованные папки и бета-обновления по умолчанию выключены.
+В [бета-версии 0.9.2](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.2) можно листать фото и видео в зашифрованной папке и восстанавливать сразу несколько файлов. Зашифрованные папки и бета-обновления по умолчанию выключены.
 
 **Пока шифрование тестируется, используйте только копии файлов.** Копии в облаке и других приложениях могут остаться видимыми.
 
@@ -116,8 +106,8 @@
 
 **Как получить бету**
 
-- В версиях 0.9.1 и 0.9.2 включите «Настройки → О приложении → Получать бета-версии» и нажмите «Проверить обновления».
-- Если у вас версия 0.9.0 или более ранняя, скачайте **GalleryPlus-0.9.3.apk** со [страницы выпуска](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.3) и установите поверх текущей версии. Удалять приложение не нужно.
+- В версии 0.9.1 включите «Настройки → О приложении → Получать бета-версии» и нажмите «Проверить обновления».
+- Если у вас версия 0.9.0 или более ранняя, скачайте **GalleryPlus-0.9.2.apk** со [страницы выпуска](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.2) и установите поверх текущей версии. Удалять приложение не нужно.
 
 Если отключить бета-обновления, установленная версия сохранится. Галерея предложит обновиться, когда выйдет более новая стабильная версия.
 
@@ -154,7 +144,7 @@
 
 Gallery+ brings photos and videos from your phone or tablet and external drives into one feed. You choose the folders. For example, you can show camera photos alongside travel pictures from an SSD and leave screenshots out.
 
-[Install 0.9.0](#галерея--gallery) · [What’s new in the 0.9.3 beta](#version-093-beta) · [License](LICENSE.md#english)
+[Install 0.9.0](#галерея--gallery) · [What’s new in the 0.9.2 beta](#version-092-beta) · [License](LICENSE.md#english)
 
 ### Set up your feed
 
@@ -210,19 +200,9 @@ Open an album in a wide window to see albums on the left and photos on the right
 
 **Already using Gallery+?** In version 0.8.8 or later, go to Settings → About → Check for updates. If an update is available, tap Update. Gallery+ verifies the file and its signature, then Android asks you to confirm installation. You don’t need to uninstall Gallery+.
 
-### Version 0.9.3 beta
+### Version 0.9.2 beta
 
-[The 0.9.3 beta](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.3) can skip the extra Android prompt when moving photos and videos to the trash.
-
-**How to skip the second prompt**
-
-On Android 12 or later, go to **Settings → Media management** in Gallery+. Allow access for Gallery+ in the Android settings that open. When you return to Gallery+, the switch shows whether access is on.
-
-This access lets Gallery+ change and delete media without repeated system prompts. Gallery+ will still ask before deleting files. You can turn access off in the same place. Android 10 and 11 do not have this switch.
-
-**Encrypted folders**
-
-Encrypted folders and beta updates are off by default.
+[The 0.9.2 beta](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.2) lets you swipe through photos and videos in an encrypted folder and restore multiple files at once. Encrypted folders and beta updates are off by default.
 
 **While encryption is in testing, use copies only.** Existing copies in cloud storage or other apps may remain visible.
 
@@ -249,8 +229,8 @@ Keep Gallery+ open and your drive connected. You can see how many files are read
 
 **How to get the beta**
 
-- On 0.9.1 and 0.9.2, turn on Settings → About → Get beta updates, then tap Check for updates.
-- On 0.9.0 or earlier, download **GalleryPlus-0.9.3.apk** from the [release page](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.3) and install it over the existing version. Keep Gallery+ installed.
+- On 0.9.1, turn on Settings → About → Get beta updates, then tap Check for updates.
+- On 0.9.0 or earlier, download **GalleryPlus-0.9.2.apk** from the [release page](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.2) and install it over the existing version. Keep Gallery+ installed.
 
 Turning off beta updates keeps your installed version until a newer stable release is available.
 
