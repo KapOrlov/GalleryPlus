@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">Кнопка загружает версию <strong>0.9.0</strong> для Android.<br>
-<a href="#как-установить">Как установить</a> · <a href="#бета-версия-091">Что нового в бете 0.9.1</a> · <a href="LICENSE.md">Лицензия</a></p>
+<a href="#как-установить">Как установить</a> · <a href="#бета-версия-092">Что нового в бете 0.9.2</a> · <a href="LICENSE.md">Лицензия</a></p>
 
 <p align="center">
   <a href="images/photos.jpg"><img src="images/photos.jpg" width="24%" alt="Вкладка «Снимки» с четырьмя фотографиями в каждом ряду · Photos feed"></a>
@@ -77,9 +77,9 @@
 
 **Как обновиться?** Начиная с 0.8.8 откройте «Настройки → О приложении → Проверить обновления». Если доступна новая версия, нажмите «Обновить». Галерея проверит файл и его подпись, а Android попросит подтвердить установку. Удалять приложение не нужно.
 
-## Бета-версия 0.9.1
+## Бета-версия 0.9.2
 
-В [бета-версии 0.9.1](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.1) появились **зашифрованные папки** и возможность получать бета-обновления. Обе функции изначально выключены.
+В [бета-версии 0.9.2](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.2) можно листать фото и видео в зашифрованной папке и восстанавливать сразу несколько файлов. Зашифрованные папки и бета-обновления по умолчанию выключены.
 
 **Пока шифрование тестируется, используйте только копии файлов.** Копии в облаке и других приложениях могут остаться видимыми.
 
@@ -88,14 +88,28 @@
 1. Включите «Настройки → Зашифрованные папки». Удерживайте миниатюру, затем отметьте файлы с одного накопителя.
 2. Откройте **«Опции → Скрыть»**. Пункт «Скрыть» находится сразу под «Переместить в альбом». В списке обычных альбомов зашифрованной папки нет.
 3. Для файлов из памяти устройства нажмите «На устройстве». Для внешнего диска нажмите «Внешний накопитель → Выбрать папку». Откройте существующую зашифрованную папку или выберите пустую папку на том же диске.
-4. Задайте пароль или введите его, если папка уже создана. Галерея проверит зашифрованную копию и попросит подтвердить **удаление оригинала без корзины**. Если отказаться, оригинал останется доступным.
+4. Задайте пароль или введите его, если папка уже создана. Подтвердите **удаление оригиналов без корзины** один раз для всей группы. Каждый оригинал удаляется только после проверки зашифрованной копии. Android может отдельно запросить доступ к файлам.
 
 - **На устройстве** папку защищают отдельный пароль и аппаратный ключ. При желании можно добавить биометрию как второй шаг. Перед удалением приложения или очисткой его данных восстановите нужные файлы.
 - **На внешнем накопителе** зашифрованные файлы остаются на самом диске. Чтобы открыть их на другом устройстве, заранее добавьте его по QR-коду с любого доверенного устройства. Для входа по-прежнему понадобится пароль папки.
 
-Если забыть пароль или потерять все доверенные устройства, вернуть файлы не получится. Перед первым использованием откройте «Настройки → О приложении → Зашифрованные папки» и прочитайте инструкцию. Чтобы вернуть файл в обычную галерею, откройте его в зашифрованной папке и нажмите «Восстановить».
+Если забыть пароль или потерять все доверенные устройства, вернуть файлы не получится. Перед первым использованием откройте «Настройки → О приложении → Зашифрованные папки» и прочитайте инструкцию.
 
-**Как попробовать бету?** Версия 0.9.0 пропустит это обновление. Скачайте **GalleryPlus-0.9.1.apk** со [страницы выпуска](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.1) и установите поверх текущей версии. Для следующих бета-обновлений включите «Настройки → О приложении → Получать бета-версии». Если отключить бета-обновления, установленная версия сохранится. Галерея предложит обновиться, когда выйдет более новая стабильная версия.
+**Как посмотреть и вернуть файлы**
+
+1. В «Альбомах» вернитесь к началу списка. Потяните его вниз примерно на половину экрана и отпустите после вибрации. Войдите в папку.
+2. Откройте снимок или видео. Чтобы посмотреть соседние файлы, листайте влево и вправо.
+3. Чтобы вернуть сразу несколько файлов, в сетке удерживайте миниатюру. Отметьте нужные файлы или нажмите **«Выбрать все»**. Файлы с предупреждением проверяйте отдельно.
+4. Нажмите **«Восстановить»**. Один раз для всей группы выберите «В исходные папки» или «В память устройства». Галерея проверит каждый восстановленный файл перед удалением его зашифрованной копии.
+
+Оставьте галерею открытой и не отключайте накопитель. На экране видно, сколько файлов уже готово. Можно остановиться после текущего файла.
+
+**Как получить бету**
+
+- В версии 0.9.1 включите «Настройки → О приложении → Получать бета-версии» и нажмите «Проверить обновления».
+- Если у вас версия 0.9.0 или более ранняя, скачайте **GalleryPlus-0.9.2.apk** со [страницы выпуска](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.2) и установите поверх текущей версии. Удалять приложение не нужно.
+
+Если отключить бета-обновления, установленная версия сохранится. Галерея предложит обновиться, когда выйдет более новая стабильная версия.
 
 ## Отзывы и отчёты об ошибках
 
@@ -130,7 +144,7 @@
 
 Gallery+ brings photos and videos from your phone or tablet and external drives into one feed. You choose the folders. For example, you can show camera photos alongside travel pictures from an SSD and leave screenshots out.
 
-[Install 0.9.0](#галерея--gallery) · [What’s new in the 0.9.1 beta](#version-091-beta) · [License](LICENSE.md#english)
+[Install 0.9.0](#галерея--gallery) · [What’s new in the 0.9.2 beta](#version-092-beta) · [License](LICENSE.md#english)
 
 ### Set up your feed
 
@@ -186,9 +200,9 @@ Open an album in a wide window to see albums on the left and photos on the right
 
 **Already using Gallery+?** In version 0.8.8 or later, go to Settings → About → Check for updates. If an update is available, tap Update. Gallery+ verifies the file and its signature, then Android asks you to confirm installation. You don’t need to uninstall Gallery+.
 
-### Version 0.9.1 beta
+### Version 0.9.2 beta
 
-[The 0.9.1 beta](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.1) adds **encrypted folders** and an option to receive beta updates. Both are off by default.
+[The 0.9.2 beta](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.2) lets you swipe through photos and videos in an encrypted folder and restore multiple files at once. Encrypted folders and beta updates are off by default.
 
 **While encryption is in testing, use copies only.** Existing copies in cloud storage or other apps may remain visible.
 
@@ -197,14 +211,28 @@ Open an album in a wide window to see albums on the left and photos on the right
 1. Turn on Settings → Encrypted folders. Touch and hold a thumbnail, then select files from a single drive or from device storage.
 2. Choose **Options → Hide**. Look for Hide just below Move to album. Encrypted folders do not appear in the regular album list.
 3. For files in device storage, choose On this device. For an external drive, choose External storage → Choose folder. Open an existing encrypted folder or select an empty folder on the same drive.
-4. Create a password or enter the one you set for this folder. Gallery+ verifies the encrypted copy and asks you to **permanently delete the original**. If you decline, the original stays visible.
+4. Create a password or enter the one you set for this folder. Confirm **permanent deletion of the originals** once for the whole selection. Gallery+ verifies each encrypted copy before deleting the original. Android may ask for additional permissions.
 
 - **On this device**, a separate password and a hardware-backed key protect the folder. You can add biometrics as a second step. Restore your files before uninstalling Gallery+ or clearing its data.
 - **On an external drive**, encrypted files stay on the drive. To open them on another device, use any trusted device to approve the new one by QR code in advance. You’ll still need the folder password.
 
-If you forget the password or lose all trusted devices, you cannot recover the files. Read the guide in Settings → About → Encrypted folders before you start. To return a file to your regular gallery, open it in the encrypted folder and tap Restore.
+If you forget the password or lose all trusted devices, you cannot recover the files. Read the guide in Settings → About → Encrypted folders before you start.
 
-**How do I try the beta?** Version 0.9.0 skips this update. Download **GalleryPlus-0.9.1.apk** from the [release page](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.1) and install it over your existing version. To get future betas, turn on Settings → About → Get beta updates. Turning this off keeps your installed version until a newer stable release is available.
+**View and restore files**
+
+1. At the top of the Albums tab, pull down about halfway and release when the device vibrates. Unlock your folder.
+2. Open a photo or video. Swipe left or right to browse nearby files.
+3. To restore a group, touch and hold a thumbnail in the grid. Tap more files or choose **Select all**. Review files with warnings separately.
+4. Tap **Restore** and choose **Original folders** or **On this device** once for the whole group. Gallery+ checks each restored file before removing its encrypted copy.
+
+Keep Gallery+ open and your drive connected. You can see how many files are ready and stop after the current file.
+
+**How to get the beta**
+
+- On 0.9.1, turn on Settings → About → Get beta updates, then tap Check for updates.
+- On 0.9.0 or earlier, download **GalleryPlus-0.9.2.apk** from the [release page](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.2) and install it over the existing version. Keep Gallery+ installed.
+
+Turning off beta updates keeps your installed version until a newer stable release is available.
 
 ### Feedback and crash reports
 
