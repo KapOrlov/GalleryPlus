@@ -2,18 +2,16 @@
 
 <div lang="ru">
 
-**Бесплатная тестовая версия** · Android 10 и новее · [English](#english)
+**Бесплатно · Android 10 и новее · Приложение тестируется** · [English](#english)
+
+Смотрите фото и видео из памяти смартфона или планшета и с внешних накопителей в одной ленте. Вы сами выбираете папки. Например, можно оставить снимки с камеры и фотографии из поездок на SSD, а скриншоты убрать из ленты.
 
 <p align="center">
   <a href="https://github.com/KapOrlov/GalleryPlus/releases/download/v0.9.0/GalleryPlus-0.9.0.apk"><img src="images/install.png" width="232" alt="Установить приложение «Галерея+» на Android · Install Gallery+ for Android"></a>
 </p>
 
-<p align="center">Кнопка загружает версию 0.9.0. Откройте файл и подтвердите установку в Android.<br>
-<a href="#как-установить">Пошаговая инструкция</a> · <a href="LICENSE.md">Лицензия</a></p>
-
-«Галерея+» показывает фото и видео из памяти устройства и с внешних накопителей в одной ленте. Вы сами выбираете, какие папки в неё добавить. Например, можно скрыть скриншоты и картинки из чатов, не удаляя сами файлы.
-
-Все функции бесплатны. В настройках можно выбрать русский или английский язык.
+<p align="center">Кнопка загружает версию <strong>0.9.0</strong> для Android.<br>
+<a href="#как-установить">Как установить</a> · <a href="#бета-версия-091">Что нового в бете 0.9.1</a> · <a href="LICENSE.md">Лицензия</a></p>
 
 <p align="center">
   <a href="images/photos.jpg"><img src="images/photos.jpg" width="24%" alt="Вкладка «Снимки» с четырьмя фотографиями в каждом ряду · Photos feed"></a>
@@ -25,41 +23,83 @@
 
 <p align="center"><em>Лента, альбом и фильтры с тестовыми снимками · <span lang="en">Feed, album and filters with sample photos</span></em></p>
 
-## Что можно сделать в галерее
+## Как настроить ленту
 
-- **Открыть фото и видео с внешнего накопителя.** Подойдёт SSD, жёсткий диск (HDD) или другой накопитель, если Android может читать с него файлы. Выберите папку на накопителе и разрешите галерее доступ к ней.
-- **Убрать скриншоты из ленты.** Откройте «Настройки → Лента и альбомы → Папки ленты». Снимите галочку рядом с папкой скриншотов и нажмите «Готово».
-- **Сменить обложку альбома.** Удерживайте палец на обложке. Затем выберите фотографию и подвиньте её в рамке. Масштаб можно менять двумя пальцами.
-- **Найти видео, которые занимают больше всего места.** Нажмите на надпись со стрелкой над снимками (например, «Дата создания ↓»). Выберите «Видео», «Размер» и «По убыванию», затем нажмите «Применить». Эти настройки действуют во всех папках и альбомах. Чтобы снова видеть все фото и видео, откройте фильтры, нажмите «Сбросить», а затем «Применить».
+- **Подключить накопитель.** Откройте «Настройки → Фото на устройстве и USB». Выберите папку на внешнем накопителе и разрешите галерее доступ к ней. Подойдёт SSD, жёсткий диск или другой накопитель, который читает ваше устройство.
+- **Убрать папку из ленты.** Откройте «Настройки → Лента и альбомы → Папки ленты», снимите галочку рядом с папкой и нажмите «Готово». Файлы останутся на месте и будут видны в других приложениях.
+- **Найти снимки за нужный год.** В фильтрах выберите сортировку по дате и группировку «Авто». Откройте «Снимки» или альбом и сведите пальцы на экране. Вместо дней появятся месяцы, затем годы. Разведите пальцы, чтобы снова увидеть дни.
+- **Найти самые большие видео.** Нажмите на надпись со стрелкой над снимками, например «Дата создания ↓». Выберите «Видео», «Размер» и «По убыванию». Нажмите «Применить». Фильтры действуют во всех альбомах. Чтобы вернуть остальные файлы, нажмите «Сбросить», затем «Применить».
+- **Исправить дату.** Откройте «Настройки → Даты файлов» и проверьте снимки без даты съёмки. Для сортировки можно использовать дату добавления или указать дату вручную. Поправки хранятся в галерее. Оригиналы не меняются.
+- **Сменить обложку альбома.** Нажмите на обложку и удерживайте её. Выберите фотографию, подвиньте её в рамке и измените масштаб двумя пальцами.
+
+<details>
+<summary><strong>Как скопировать или переместить файлы</strong></summary>
+
+Удерживайте миниатюру, чтобы выделить файл. Отметьте остальные снимки или видео и выберите нужное действие.
+
+- Выберите **«Копировать»**, чтобы оставить оригиналы в исходной папке.
+- Выберите **«Переместить»**, чтобы сменить папку. При переносе на другой накопитель галерея сначала проверяет копии и только потом удаляет оригиналы. Android может запросить разрешение.
+
+</details>
+
+## Просмотр фото и видео
+
+Коснитесь экрана, чтобы скрыть или вернуть кнопки и миниатюры. Листайте миниатюры внизу, чтобы перейти к другому файлу. Кнопка рядом с ⋮ вверху справа поворачивает экран.
+
+Видео запускается при открытии. Нажмите **1×** рядом со временем, чтобы выбрать скорость от 0,2× до 5×. Значок динамика включает и выключает звук. Галерея запомнит ваш выбор.
+
+**Как найти точный момент в видео**
+
+1. Коснитесь миниатюры текущего ролика. Она развернётся в ленту кадров.
+2. Потяните ленту, чтобы подвести нужный кадр под белую черту. Для точной перемотки задержите палец на ленте. Она расширится, и появятся доли секунды.
+3. Отпустите палец. Если видео было на паузе, оно останется на паузе. Ещё одно касание свернёт ленту без перемотки.
+
+<details>
+<summary><strong>Планшеты, Samsung DeX, мышь и клавиатура</strong></summary>
+
+Откройте альбом в широком окне. Слева появится список альбомов, справа — снимки. При изменении ширины окна галерея подстроит сетку и сохранит место просмотра и выделение.
+
+| Действие | Управление |
+| --- | --- |
+| Изменить размер миниатюр | Ctrl + колесо мыши |
+| Перейти к другому снимку в сетке | Стрелки |
+| Открыть файл | Enter |
+| Выделить файл или снять выделение | Пробел или правая кнопка мыши |
+| Закрыть просмотр или отменить выбор | Esc |
+
+</details>
 
 ## Как установить
 
-1. Нажмите зелёную кнопку «Установить» [вверху страницы](#галерея--gallery). Начнётся загрузка приложения.
-2. Откройте скачанный файл в папке «Загрузки» и нажмите «Установить». Если Android запросит разрешение на установку из этого источника, дайте его и вернитесь к установке.
-3. Запустите приложение, нажмите «Продолжить» и следуйте подсказкам на экране, чтобы разрешить доступ к нужным фото и видео.
+1. Нажмите зелёную кнопку [«Установить» вверху страницы](#галерея--gallery).
+2. Прочитайте [лицензию](LICENSE.md). Откройте файл **GalleryPlus-0.9.0.apk** в «Загрузках» и нажмите «Установить». Если Android запросит разрешение на установку из этого источника, дайте его и вернитесь к установке.
+3. Откройте приложение, нажмите «Продолжить» и выберите, к каким фото и видео разрешить доступ. По умолчанию галерея учитывает язык системы. Чтобы выбрать русский или английский вручную, откройте «Настройки → Язык».
 
-**Как обновить приложение?** Удалять прежнюю версию не нужно. Если у вас установлена версия 0.8.8 или более новая, откройте «Настройки → О приложении → Проверить обновления». Если доступна новая версия, нажмите «Обновить». Галерея проверит файл и его подпись, а Android попросит подтвердить установку.
+**Как обновиться?** Начиная с 0.8.8 откройте «Настройки → О приложении → Проверить обновления». Если доступна новая версия, нажмите «Обновить». Галерея проверит файл и его подпись, а Android попросит подтвердить установку. Удалять приложение не нужно.
 
-## Хотите попробовать бета-версию?
+## Бета-версия 0.9.1
 
-[Галерея+ 0.9.1 для тестирования](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.1) добавляет зашифрованные папки. **Пока пробуйте их только на копиях.** Без пароля вернуть файлы не получится.
+В [бета-версии 0.9.1](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.1) появились **зашифрованные папки** и возможность получать бета-обновления. Обе функции изначально выключены.
 
-Версия 0.9.0 не предложит эту бету автоматически. На странице выпуска выберите **GalleryPlus-0.9.1.apk** и установите поверх текущей версии. Для следующих бета-обновлений включите «Настройки → О приложении → Получать бета-версии». По умолчанию доступны только стабильные обновления.
+**Пока шифрование тестируется, используйте только копии файлов.** Когда вы выбираете «Опции → Скрыть», галерея создаёт и проверяет зашифрованную копию. После вашего подтверждения она удаляет оригинал, минуя корзину. Уже существующие копии в облаке и других приложениях могут остаться видимыми.
 
-Если выключить бета-обновления, текущая версия останется до выхода более новой стабильной. Не удаляйте приложение для возврата к старой версии. Так можно потерять доступ к зашифрованным файлам.
+- **На устройстве** папку защищают отдельный пароль и аппаратный ключ. При желании можно добавить биометрию как второй шаг. Перед удалением приложения или очисткой его данных восстановите нужные файлы.
+- **На внешнем накопителе** зашифрованные файлы остаются на самом диске. Чтобы открыть их на другом устройстве, заранее добавьте его по QR-коду с любого доверенного устройства. Для входа по-прежнему понадобится пароль папки.
 
-## Нашли ошибку или хотите что-то предложить?
+Если забыть пароль или потерять все доверенные устройства, вернуть файлы не получится. Перед первым использованием откройте «Настройки → О приложении → Зашифрованные папки» и прочитайте инструкцию. Включить функцию можно в разделе «Настройки».
 
-Откройте «Настройки → О приложении» и нажмите «Написать отзыв». Если что-то пошло не так, расскажите, что вы хотели сделать и что произошло.
+**Как попробовать бету?** Версия 0.9.0 пропустит это обновление. Скачайте **GalleryPlus-0.9.1.apk** со [страницы выпуска](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.1) и установите поверх текущей версии. Для следующих бета-обновлений включите «Настройки → О приложении → Получать бета-версии». Если отключить бета-обновления, установленная версия сохранится. Галерея предложит обновиться, когда выйдет более новая стабильная версия.
 
-Если при сбое галерея создала отчёт, он хранится на устройстве. В разделе «О приложении» вы можете прочитать отчёт, удалить его или отправить мне через Gmail.
+## Отзывы и отчёты об ошибках
+
+В разделе «О приложении» нажмите «Написать отзыв». Расскажите, что вы хотели сделать и что произошло. Если при сбое галерея создала отчёт, он хранится на устройстве. В этом же разделе можно прочитать его, удалить или отправить через Gmail.
 
 <details>
 <summary>Какие данные получает GitHub?</summary>
 
-При запуске галерея ищет обновления. Это происходит не чаще одного раза в сутки. Автоматическую проверку можно отключить в разделе «О приложении». Загрузка начнётся только после того, как вы нажмёте «Обновить».
+При открытии галерея автоматически ищет обновления не чаще раза в сутки. Эту проверку можно отключить в разделе «О приложении». Загрузка начинается только после нажатия «Обновить».
 
-Когда галерея проверяет наличие обновлений или скачивает новую версию, GitHub получает ваш IP-адрес и другие сетевые данные. Галерея не передаёт на GitHub фотографии, видео, имена файлов и отчёты о сбоях.
+При проверке и загрузке обновлений GitHub получает ваш IP-адрес и другие сетевые данные. Галерея не передаёт на GitHub фото, видео, имена файлов и отчёты о сбоях.
 
 </details>
 
@@ -79,45 +119,87 @@
 
 ## English
 
-[Install for Android ↑](#галерея--gallery) · [Русский](#галерея--gallery)
+**Free · Android 10 or later · Currently in testing** · [Русский](#галерея--gallery)
 
-Gallery+ brings photos and videos from your device and external drives together in one feed. You choose which folders to include. For example, you can hide screenshots and images from chats without deleting them from your device.
+Gallery+ brings photos and videos from your phone or tablet and external drives into one feed. You choose the folders. For example, you can show camera photos alongside travel pictures from an SSD and leave screenshots out.
 
-**All features are free.** This is a test version for Android 10 or later. Gallery+ is available in English and Russian.
+[Install 0.9.0](#галерея--gallery) · [What’s new in the 0.9.1 beta](#version-091-beta) · [License](LICENSE.md#english)
 
-### Try it out
+### Set up your feed
 
-- **Browse photos and videos on an external drive.** You can use an SSD, a hard disk drive (HDD) or any other drive your Android device can read. Choose a folder on the drive and give Gallery+ access to it.
-- **Hide screenshots from your feed.** Go to Settings → Feed and albums → Feed folders. Deselect the folder that contains your screenshots and tap Done.
-- **Change an album cover.** Touch and hold the cover, choose a photo, then drag it into place. Pinch to zoom.
-- **Find the videos that take up the most space.** Tap the sort label above your photos (for example, **Date created ↓**). Choose Videos, Size and Descending, then tap Apply. These settings apply to all folders and albums. To see all your photos and videos again, open the filters, tap Reset, then tap Apply.
+- **Connect a drive.** Go to Settings → Device photos and USB. Choose a folder and grant Gallery+ access. You can use an SSD, a hard disk or any other drive your device can read.
+- **Remove a folder from the feed.** Go to Settings → Feed and albums → Feed folders. Deselect the folder and tap Done. The files stay where they are and remain visible in other apps.
+- **Find photos from a particular year.** Sort by date and choose Auto grouping. Pinch in on the Photos tab or in an album to switch from days to months, then years. Pinch out to go back.
+- **Find your largest videos.** Tap the sort label above the photos, such as **Date created ↓**. Choose Videos, Size and Descending, then tap Apply. Filters apply to all albums. To see the other files again, tap Reset, then Apply.
+- **Correct a date.** Go to Settings → File dates to review photos with no capture date. You can sort them by the date they were added or enter a date yourself. Corrections stay in Gallery+ and leave the originals unchanged.
+- **Change an album cover.** Touch and hold the cover, choose a photo and drag it into place. Pinch to zoom.
+
+<details>
+<summary><strong>How to copy or move files</strong></summary>
+
+Touch and hold a thumbnail to select it. Tap any other photos or videos you want to include, then choose an action.
+
+- Choose **Copy** to keep the originals in the source folder.
+- Choose **Move** to change folders. When moving files to another drive, Gallery+ verifies the copies before removing the originals. Android may ask for permission.
+
+</details>
+
+### View photos and videos
+
+Tap the screen to hide or show the controls and thumbnails. Swipe along the thumbnails to switch files. Tap the button next to ⋮ in the upper right to rotate the screen.
+
+Videos play when you open them. Tap **1×** next to the time to choose a speed from 0.2× to 5×. Tap the speaker icon to mute or unmute. Gallery+ remembers your sound preference.
+
+**Find an exact moment in a video**
+
+1. Tap the current video’s thumbnail to expand the timeline.
+2. Drag the frames under the white line. For finer control, hold your finger on the timeline until it expands and shows fractions of a second.
+3. Lift your finger. If the video was paused, it stays paused. Tap the timeline again to collapse it without changing your position.
+
+<details>
+<summary><strong>Tablets, Samsung DeX, mouse and keyboard</strong></summary>
+
+Open an album in a wide window to see albums on the left and photos on the right. When you resize the window, the grid adjusts and keeps your place and selection.
+
+| Action | Control |
+| --- | --- |
+| Resize thumbnails | Ctrl + mouse wheel |
+| Navigate the grid | Arrow keys |
+| Open a file | Enter |
+| Select or deselect a file | Space or right-click |
+| Close the viewer or clear the selection | Esc |
+
+</details>
 
 ### Install or update
 
-1. Tap the green [Install button at the top of this page](#галерея--gallery) to download Gallery+.
-2. Read the [license](LICENSE.md#english), open the file in Downloads and tap Install. If Android asks for permission to install apps from this source, allow it and return to the installer.
-3. Open Gallery+, tap Continue and follow the prompts to choose which photos and videos the app can access.
+1. Tap the green [Install button at the top of the page](#галерея--gallery).
+2. Read the [license](LICENSE.md#english). Open **GalleryPlus-0.9.0.apk** in Downloads and tap Install. If Android asks for permission to install apps from this source, allow it and return to the installer.
+3. Open Gallery+, tap Continue and choose which photos and videos the app can access. Gallery+ uses your system language preferences by default. You can choose English or Russian in Settings → Language.
 
-**Already using Gallery+?** Keep it installed. In version 0.8.8 or later, go to Settings → About → Check for updates. If an update is available, tap Update. Gallery+ checks the file and its signature. Android then asks you to confirm the installation.
+**Already using Gallery+?** In version 0.8.8 or later, go to Settings → About → Check for updates. If an update is available, tap Update. Gallery+ verifies the file and its signature, then Android asks you to confirm installation. You don’t need to uninstall Gallery+.
 
-### Want to try the beta?
+### Version 0.9.1 beta
 
-The green button downloads 0.9.0. [Gallery+ 0.9.1 beta](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.1) adds encrypted folders. **Test them on copies only.** If you forget the password, you cannot recover the files.
+[The 0.9.1 beta](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.1) adds **encrypted folders** and an option to receive beta updates. Both are off by default.
 
-Version 0.9.0 will skip this beta. To try it, download **GalleryPlus-0.9.1.apk** from the release page and install it over your current version. To get future betas, turn on Settings → About → Get beta updates. By default, you get stable updates only.
+**While encryption is in testing, use copies only.** When you choose Options → Hide, Gallery+ creates and verifies an encrypted copy. Once you confirm, it deletes the original without moving it to the trash. Existing copies in cloud storage or other apps may remain visible.
 
-Turning off beta updates keeps your current version until a newer stable version is available. Do not uninstall to roll back. You could lose access to encrypted files.
+- **On this device**, a separate password and a hardware-backed key protect the folder. You can add biometrics as a second step. Restore your files before uninstalling Gallery+ or clearing its data.
+- **On an external drive**, encrypted files stay on the drive. To open them on another device, use any trusted device to approve the new one by QR code in advance. You’ll still need the folder password.
 
-### Found a bug or have an idea?
+If you forget the password or lose all trusted devices, you cannot recover the files. You can read the guide in Settings → About → Encrypted folders before you turn the feature on in Settings.
 
-Go to Settings → About and tap Send feedback. If something went wrong, tell me what you were trying to do and what happened.
+**How do I try the beta?** Version 0.9.0 skips this update. Download **GalleryPlus-0.9.1.apk** from the [release page](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.1) and install it over your existing version. To get future betas, turn on Settings → About → Get beta updates. Turning this off keeps your installed version until a newer stable release is available.
 
-If Gallery+ saves a crash report, it stays on your device. In the About section, you can read the report, delete it or send it to me through Gmail.
+### Feedback and crash reports
+
+Go to Settings → About → Send feedback. Tell me what you were trying to do and what happened. If Gallery+ saves a crash report, it stays on your device. In About, you can read the report, delete it or send it through Gmail.
 
 <details>
 <summary>What information does GitHub receive?</summary>
 
-When you open Gallery+, it checks for updates at most once a day. You can turn off automatic checks in the About section. Downloads start only when you tap Update.
+When you open Gallery+, it automatically checks for updates at most once a day. You can turn off automatic checks in About. Downloads start only when you tap Update.
 
 When Gallery+ checks for updates or downloads a new version, GitHub receives your IP address and other network information. Gallery+ does not send GitHub your photos, videos, filenames or crash reports.
 
