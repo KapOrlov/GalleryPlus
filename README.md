@@ -37,8 +37,8 @@
 
 Удерживайте миниатюру, чтобы выделить файл. Отметьте остальные снимки или видео и выберите нужное действие.
 
-- Выберите **«Копировать»**, чтобы оставить оригиналы в исходной папке.
-- Выберите **«Переместить»**, чтобы сменить папку. При переносе на другой накопитель галерея сначала проверяет копии и только потом удаляет оригиналы. Android может запросить разрешение.
+- В меню «Опции» выберите **«Копировать в альбом»**, чтобы оставить оригиналы в исходной папке.
+- Выберите **«Переместить в альбом»**, чтобы сменить папку. При переносе на другой накопитель галерея сначала проверяет копии и только потом удаляет оригиналы. Android может запросить разрешение.
 
 </details>
 
@@ -81,12 +81,19 @@
 
 В [бета-версии 0.9.1](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.1) появились **зашифрованные папки** и возможность получать бета-обновления. Обе функции изначально выключены.
 
-**Пока шифрование тестируется, используйте только копии файлов.** Когда вы выбираете «Опции → Скрыть», галерея создаёт и проверяет зашифрованную копию. После вашего подтверждения она удаляет оригинал, минуя корзину. Уже существующие копии в облаке и других приложениях могут остаться видимыми.
+**Пока шифрование тестируется, используйте только копии файлов.** Копии в облаке и других приложениях могут остаться видимыми.
+
+**Как перенести файлы в зашифрованную папку**
+
+1. Включите «Настройки → Зашифрованные папки». Удерживайте миниатюру, затем отметьте файлы с одного накопителя.
+2. Откройте **«Опции → Скрыть»**. Пункт «Скрыть» находится сразу под «Переместить в альбом». В списке обычных альбомов зашифрованной папки нет.
+3. Для файлов из памяти устройства нажмите «На устройстве». Для внешнего диска нажмите «Внешний накопитель → Выбрать папку». Откройте существующую зашифрованную папку или выберите пустую папку на том же диске.
+4. Задайте пароль или введите его, если папка уже создана. Галерея проверит зашифрованную копию и попросит подтвердить **удаление оригинала без корзины**. Если отказаться, оригинал останется доступным.
 
 - **На устройстве** папку защищают отдельный пароль и аппаратный ключ. При желании можно добавить биометрию как второй шаг. Перед удалением приложения или очисткой его данных восстановите нужные файлы.
 - **На внешнем накопителе** зашифрованные файлы остаются на самом диске. Чтобы открыть их на другом устройстве, заранее добавьте его по QR-коду с любого доверенного устройства. Для входа по-прежнему понадобится пароль папки.
 
-Если забыть пароль или потерять все доверенные устройства, вернуть файлы не получится. Перед первым использованием откройте «Настройки → О приложении → Зашифрованные папки» и прочитайте инструкцию. Включить функцию можно в разделе «Настройки».
+Если забыть пароль или потерять все доверенные устройства, вернуть файлы не получится. Перед первым использованием откройте «Настройки → О приложении → Зашифрованные папки» и прочитайте инструкцию. Чтобы вернуть файл в обычную галерею, откройте его в зашифрованной папке и нажмите «Восстановить».
 
 **Как попробовать бету?** Версия 0.9.0 пропустит это обновление. Скачайте **GalleryPlus-0.9.1.apk** со [страницы выпуска](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.1) и установите поверх текущей версии. Для следующих бета-обновлений включите «Настройки → О приложении → Получать бета-версии». Если отключить бета-обновления, установленная версия сохранится. Галерея предложит обновиться, когда выйдет более новая стабильная версия.
 
@@ -139,8 +146,8 @@ Gallery+ brings photos and videos from your phone or tablet and external drives 
 
 Touch and hold a thumbnail to select it. Tap any other photos or videos you want to include, then choose an action.
 
-- Choose **Copy** to keep the originals in the source folder.
-- Choose **Move** to change folders. When moving files to another drive, Gallery+ verifies the copies before removing the originals. Android may ask for permission.
+- In Options, choose **Copy to album** to keep the originals in the source folder.
+- Choose **Move to album** to change folders. When moving files to another drive, Gallery+ verifies the copies before removing the originals. Android may ask for permission.
 
 </details>
 
@@ -183,12 +190,19 @@ Open an album in a wide window to see albums on the left and photos on the right
 
 [The 0.9.1 beta](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.1) adds **encrypted folders** and an option to receive beta updates. Both are off by default.
 
-**While encryption is in testing, use copies only.** When you choose Options → Hide, Gallery+ creates and verifies an encrypted copy. Once you confirm, it deletes the original without moving it to the trash. Existing copies in cloud storage or other apps may remain visible.
+**While encryption is in testing, use copies only.** Existing copies in cloud storage or other apps may remain visible.
+
+**Move files into an encrypted folder**
+
+1. Turn on Settings → Encrypted folders. Touch and hold a thumbnail, then select files from a single drive or from device storage.
+2. Choose **Options → Hide**. Look for Hide just below Move to album. Encrypted folders do not appear in the regular album list.
+3. For files in device storage, choose On this device. For an external drive, choose External storage → Choose folder. Open an existing encrypted folder or select an empty folder on the same drive.
+4. Create a password or enter the one you set for this folder. Gallery+ verifies the encrypted copy and asks you to **permanently delete the original**. If you decline, the original stays visible.
 
 - **On this device**, a separate password and a hardware-backed key protect the folder. You can add biometrics as a second step. Restore your files before uninstalling Gallery+ or clearing its data.
 - **On an external drive**, encrypted files stay on the drive. To open them on another device, use any trusted device to approve the new one by QR code in advance. You’ll still need the folder password.
 
-If you forget the password or lose all trusted devices, you cannot recover the files. You can read the guide in Settings → About → Encrypted folders before you turn the feature on in Settings.
+If you forget the password or lose all trusted devices, you cannot recover the files. Read the guide in Settings → About → Encrypted folders before you start. To return a file to your regular gallery, open it in the encrypted folder and tap Restore.
 
 **How do I try the beta?** Version 0.9.0 skips this update. Download **GalleryPlus-0.9.1.apk** from the [release page](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.1) and install it over your existing version. To get future betas, turn on Settings → About → Get beta updates. Turning this off keeps your installed version until a newer stable release is available.
 
