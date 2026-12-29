@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">Кнопка загружает версию <strong>0.9.0</strong> для Android.<br>
-<a href="#как-установить">Как установить</a> · <a href="#бета-версия-093">Что нового в бете 0.9.3</a> · <a href="LICENSE.md">Лицензия</a></p>
+<a href="#как-установить">Как установить</a> · <a href="#бета-версия-094">Что нового в бете 0.9.4</a> · <a href="LICENSE.md">Лицензия</a></p>
 
 <p align="center">
   <a href="images/photos.jpg"><img src="images/photos.jpg" width="24%" alt="Вкладка «Снимки» с четырьмя фотографиями в каждом ряду · Photos feed"></a>
@@ -77,9 +77,18 @@
 
 **Как обновиться?** Начиная с 0.8.8 откройте «Настройки → О приложении → Проверить обновления». Если доступна новая версия, нажмите «Обновить». Галерея проверит файл и его подпись, а Android попросит подтвердить установку. Удалять приложение не нужно.
 
-## Бета-версия 0.9.3
+## Бета-версия 0.9.4
 
-В [бета-версии 0.9.3, сборка 32](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.3) можно создать несколько зашифрованных папок. Если у вас уже есть 0.9.3, установите обновление поверх неё. **Не удаляйте приложение** — без его ключей можно потерять доступ к файлам.
+В [бета-версии 0.9.4](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.4) скрытые папки выглядят как обычные альбомы. До входа вы увидите только названия и замки. **Устанавливайте обновление поверх текущей версии.** При удалении приложения можно потерять доступ к зашифрованным файлам.
+
+**Как поделиться из скрытой папки**
+
+Откройте снимок или видео и нажмите «Поделиться». Чтобы отправить несколько файлов, удерживайте миниатюру, отметьте нужные и нажмите «Поделиться» на нижней панели. За раз можно выбрать до 300 файлов.
+
+- **Без сжатия** сохраняет качество и все встроенные данные, включая дату и координаты, если они есть.
+- **Фото в JPEG** создаёт копии снимков без исходных метаданных и анимации. Качество и разрешение могут снизиться. Видео в обоих режимах передаются без изменений и могут содержать координаты.
+
+Во время подготовки оставьте галерею открытой. На устройстве понадобится свободное место для временных зашифрованных копий. Подготовку можно отменить. Папка заблокируется перед выбором приложения, а оригиналы останутся скрытыми. В меню отправки Android могут появиться миниатюры выбранных файлов. Галерея+ даёт доступ к копиям на срок до 30 минут. Получатель может сохранить их у себя.
 
 **Как создать папку**
 
@@ -129,8 +138,8 @@ PIN проще ввести, но его легче подобрать. Посл
 
 **Как получить бету**
 
-- В версиях от 0.9.1 до 0.9.3 включите «Настройки → О приложении → Получать бета-версии» и нажмите «Проверить обновления».
-- Если у вас версия 0.9.0 или более ранняя, скачайте **GalleryPlus-0.9.3.apk** со [страницы выпуска](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.3) и установите поверх текущей версии. Удалять приложение не нужно.
+- В версиях от 0.9.1 до 0.9.4 включите «Настройки → О приложении → Получать бета-версии» и нажмите «Проверить обновления».
+- Если у вас версия 0.9.0 или более ранняя, скачайте **GalleryPlus-0.9.4.apk** со [страницы выпуска](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.4) и установите поверх текущей версии. Удалять приложение не нужно.
 
 Если отключить бета-обновления, установленная версия сохранится. Галерея предложит обновиться, когда выйдет более новая стабильная версия.
 
@@ -167,7 +176,7 @@ PIN проще ввести, но его легче подобрать. Посл
 
 Gallery+ brings photos and videos from your phone or tablet and external drives into one feed. You choose the folders. For example, you can show camera photos alongside travel pictures from an SSD and leave screenshots out.
 
-[Install 0.9.0](#галерея--gallery) · [What’s new in the 0.9.3 beta](#version-093-beta) · [License](LICENSE.md#english)
+[Install 0.9.0](#галерея--gallery) · [What’s new in the 0.9.4 beta](#version-094-beta) · [License](LICENSE.md#english)
 
 ### Set up your feed
 
@@ -223,9 +232,18 @@ Open an album in a wide window to see albums on the left and photos on the right
 
 **Already using Gallery+?** In version 0.8.8 or later, go to Settings → About → Check for updates. If an update is available, tap Update. Gallery+ verifies the file and its signature, then Android asks you to confirm installation. You don’t need to uninstall Gallery+.
 
-### Version 0.9.3 beta
+### Version 0.9.4 beta
 
-[Gallery+ 0.9.3 beta, build 32](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.3) supports multiple encrypted folders. If you already have 0.9.3, install the update over it. **Keep Gallery+ installed** to avoid losing the keys to your files.
+In the [Gallery+ 0.9.4 beta](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.4), hidden folders look like regular albums. You see only names and locks until you unlock a folder. **Install the update over your current version.** Uninstalling the app can cut off access to encrypted files.
+
+**Share from a hidden folder**
+
+Open a photo or video and tap Share. To share several files, touch and hold a thumbnail, select up to 300 files and tap Share on the bottom toolbar.
+
+- **Original quality** keeps the original file and embedded details such as dates and location.
+- **Photos as JPEG** creates copies without original metadata or animation. Quality and resolution may decrease. Both options leave videos unchanged, including any location data.
+
+Keep Gallery+ open during preparation. You need free space on the device for temporary encrypted copies. You can cancel preparation. The folder locks before you choose a receiving app. Originals stay hidden. Android may show previews of selected items in the share menu. Gallery+ provides access for up to 30 minutes. Recipients can keep copies they save.
 
 **Create a folder**
 
@@ -275,8 +293,8 @@ Keep Gallery+ open and your drive connected. You can see how many files are read
 
 **How to get the beta**
 
-- On 0.9.1 through 0.9.3, turn on Settings → About → Get beta updates, then tap Check for updates.
-- On 0.9.0 or earlier, download **GalleryPlus-0.9.3.apk** from the [release page](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.3) and install it over the existing version. Keep Gallery+ installed.
+- On 0.9.1 through 0.9.4, turn on Settings → About → Get beta updates, then tap Check for updates.
+- On 0.9.0 or earlier, download **GalleryPlus-0.9.4.apk** from the [release page](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.4) and install it over the existing version. Keep Gallery+ installed.
 
 Turning off beta updates keeps your installed version until a newer stable release is available.
 
