@@ -8,7 +8,7 @@
   <a href="https://github.com/KapOrlov/GalleryPlus/releases/download/v0.9.0/GalleryPlus-0.9.0.apk"><img src="images/install.png" width="232" alt="Установить приложение «Галерея+» на Android · Install Gallery+ for Android"></a>
 </p>
 
-<p align="center">После загрузки откройте файл и подтвердите установку в Android.<br>
+<p align="center">Кнопка загружает версию 0.9.0. Откройте файл и подтвердите установку в Android.<br>
 <a href="#как-установить">Пошаговая инструкция</a> · <a href="LICENSE.md">Лицензия</a></p>
 
 «Галерея+» показывает фото и видео из памяти устройства и с внешних накопителей в одной ленте. Вы сами выбираете, какие папки в неё добавить. Например, можно скрыть скриншоты и картинки из чатов, не удаляя сами файлы.
@@ -39,6 +39,14 @@
 3. Запустите приложение, нажмите «Продолжить» и следуйте подсказкам на экране, чтобы разрешить доступ к нужным фото и видео.
 
 **Как обновить приложение?** Удалять прежнюю версию не нужно. Если у вас установлена версия 0.8.8 или более новая, откройте «Настройки → О приложении → Проверить обновления». Если доступна новая версия, нажмите «Обновить». Галерея проверит файл и его подпись, а Android попросит подтвердить установку.
+
+## Хотите попробовать бета-версию?
+
+[Галерея+ 0.9.1 для тестирования](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.1) добавляет зашифрованные папки. **Пока пробуйте их только на копиях.** Без пароля вернуть файлы не получится.
+
+Версия 0.9.0 не предложит эту бету автоматически. На странице выпуска выберите **GalleryPlus-0.9.1.apk** и установите поверх текущей версии. Для следующих бета-обновлений включите «Настройки → О приложении → Получать бета-версии». По умолчанию доступны только стабильные обновления.
+
+Если выключить бета-обновления, текущая версия останется до выхода более новой стабильной. Не удаляйте приложение для возврата к старой версии. Так можно потерять доступ к зашифрованным файлам.
 
 ## Нашли ошибку или хотите что-то предложить?
 
@@ -91,6 +99,14 @@ Gallery+ brings photos and videos from your device and external drives together 
 3. Open Gallery+, tap Continue and follow the prompts to choose which photos and videos the app can access.
 
 **Already using Gallery+?** Keep it installed. In version 0.8.8 or later, go to Settings → About → Check for updates. If an update is available, tap Update. Gallery+ checks the file and its signature. Android then asks you to confirm the installation.
+
+### Want to try the beta?
+
+The green button downloads 0.9.0. [Gallery+ 0.9.1 beta](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.1) adds encrypted folders. **Test them on copies only.** If you forget the password, you cannot recover the files.
+
+Version 0.9.0 will skip this beta. To try it, download **GalleryPlus-0.9.1.apk** from the release page and install it over your current version. To get future betas, turn on Settings → About → Get beta updates. By default, you get stable updates only.
+
+Turning off beta updates keeps your current version until a newer stable version is available. Do not uninstall to roll back. You could lose access to encrypted files.
 
 ### Found a bug or have an idea?
 
