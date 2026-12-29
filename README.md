@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">Кнопка загружает версию <strong>0.9.0</strong> для Android.<br>
-<a href="#как-установить">Как установить</a> · <a href="#бета-версия-094">Что нового в бете 0.9.4</a> · <a href="LICENSE.md">Лицензия</a></p>
+<a href="#как-установить">Как установить</a> · <a href="#бета-версия-095">Что нового в бете 0.9.5</a> · <a href="LICENSE.md">Лицензия</a></p>
 
 <p align="center">
   <a href="images/photos.jpg"><img src="images/photos.jpg" width="24%" alt="Вкладка «Снимки» с четырьмя фотографиями в каждом ряду · Photos feed"></a>
@@ -77,9 +77,19 @@
 
 **Как обновиться?** Начиная с 0.8.8 откройте «Настройки → О приложении → Проверить обновления». Если доступна новая версия, нажмите «Обновить». Галерея проверит файл и его подпись, а Android попросит подтвердить установку. Удалять приложение не нужно.
 
-## Бета-версия 0.9.4
+## Бета-версия 0.9.5
 
-В [бета-версии 0.9.4](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.4) скрытые папки выглядят как обычные альбомы. До входа вы увидите только названия и замки. **Устанавливайте обновление поверх текущей версии.** При удалении приложения можно потерять доступ к зашифрованным файлам.
+В [бета-версии 0.9.5](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.5) можно вернуть доступ к скрытой папке на другом смартфоне или планшете, даже если прежнего устройства уже нет. **Установите обновление поверх текущей версии.** Не удаляйте приложение и не очищайте его данные. Сначала попробуйте перенести несколько тестовых снимков.
+
+**Как подготовиться к переносу**
+
+1. Откройте скрытую папку, нажмите на шестерёнку и выберите «Резервная копия и доступ». Нужен пароль папки от 12 знаков. С PIN-кодом экспорт недоступен.
+2. Сохраните файл доступа **.gpr** отдельно от пароля и данных. Для внутренней памяти сохраните ещё и зашифрованную копию **.gpb** за пределами устройства. Для внешней папки понадобится сам диск.
+3. На другом устройстве с версией 0.9.5 откройте скрытый раздел и нажмите «Восстановить доступ». Выберите копию или папку на диске, укажите файл доступа и введите пароль. Проверьте снимки и видео до удаления исходных данных.
+
+У кого есть файл доступа, пароль и зашифрованные данные, тот сможет открыть папку без старого устройства и его биометрии. После добавления файлов обновите копию .gpb. После смены пароля создайте оба файла заново.
+
+**Если снимки всё ещё видны в других приложениях**, откройте скрытую папку → шестерёнка → «Проверить открытые копии». Галерея сравнит доступные фото и видео по содержимому. Проверка ничего не удаляет. Она может пропустить изменённые, облачные или недоступные файлы.
 
 **Как поделиться из скрытой папки**
 
@@ -97,7 +107,7 @@
 3. Введите название. Выберите **PIN-код из 4 цифр** или **пароль от 12 знаков**. Введите его дважды и подтвердите создание папки. В скрытом разделе названия видны до входа. У каждой папки свой пароль или PIN.
 4. Чтобы поменять способ входа в локальную папку, откройте её и нажмите «Настройки папки → Сменить пароль или PIN-код». Для этого нужен действующий пароль или PIN. В этих настройках также можно переименовать или удалить папку. Прежняя локальная папка отображается как «Личная папка».
 
-PIN проще ввести, но его легче подобрать. После пяти неверных попыток входа придётся подождать. На внешнем накопителе пароль или PIN общий для всех доверенных устройств, а выбранное название хранится только на этом устройстве.
+PIN проще ввести, но его легче подобрать. После пяти неверных попыток входа придётся подождать. На внешнем накопителе пароль или PIN общий для всех доверенных устройств. Команда «Создать папку на диске» присваивает каталогу случайное имя и сохраняет название альбома на диске в зашифрованном виде. Имена прежних каталогов остаются видны в файловом менеджере.
 
 **Как переместить файлы между зашифрованными папками**
 
@@ -123,9 +133,9 @@ PIN проще ввести, но его легче подобрать. Посл
 4. Задайте пароль или PIN-код либо введите действующий. Подтвердите **удаление оригиналов без корзины** один раз для всей группы. Каждый оригинал удаляется только после проверки зашифрованной копии. Android может отдельно запросить доступ к файлам.
 
 - **На устройстве** папку защищают отдельный пароль или PIN-код и аппаратный ключ. При желании можно добавить биометрию как второй шаг. Перед удалением приложения или очисткой его данных восстановите нужные файлы.
-- **На внешнем накопителе** зашифрованные файлы остаются на самом диске. Чтобы открыть их на другом устройстве, заранее добавьте его по QR-коду с любого доверенного устройства. Для входа по-прежнему понадобится пароль или PIN-код папки.
+- **На внешнем накопителе** зашифрованные файлы остаются на самом диске. Добавить другое устройство можно по QR-коду с любого доверенного устройства. Для входа по-прежнему понадобится пароль или PIN-код папки. При наличии файла доступа и длинного пароля можно обойтись без QR-кода.
 
-Если забыть пароль или PIN-код либо потерять все доверенные устройства, вернуть файлы не получится. Перед первым использованием откройте «Настройки → О приложении → Зашифрованные папки» и прочитайте инструкцию.
+Если потерять все доверенные устройства без заранее подготовленной резервной копии или файла доступа к диску, вернуть файлы не получится. Пароль от копии восстановить нельзя. Перед первым использованием откройте «Настройки → О приложении → Зашифрованные папки» и прочитайте инструкцию.
 
 **Как посмотреть и вернуть файлы**
 
@@ -139,7 +149,7 @@ PIN проще ввести, но его легче подобрать. Посл
 **Как получить бету**
 
 - В версиях от 0.9.1 до 0.9.4 включите «Настройки → О приложении → Получать бета-версии» и нажмите «Проверить обновления».
-- Если у вас версия 0.9.0 или более ранняя, скачайте **GalleryPlus-0.9.4.apk** со [страницы выпуска](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.4) и установите поверх текущей версии. Удалять приложение не нужно.
+- Если у вас версия 0.9.0 или более ранняя, скачайте **GalleryPlus-0.9.5.apk** со [страницы выпуска](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.5) и установите поверх текущей версии. Удалять приложение не нужно.
 
 Если отключить бета-обновления, установленная версия сохранится. Галерея предложит обновиться, когда выйдет более новая стабильная версия.
 
@@ -176,7 +186,7 @@ PIN проще ввести, но его легче подобрать. Посл
 
 Gallery+ brings photos and videos from your phone or tablet and external drives into one feed. You choose the folders. For example, you can show camera photos alongside travel pictures from an SSD and leave screenshots out.
 
-[Install 0.9.0](#галерея--gallery) · [What’s new in the 0.9.4 beta](#version-094-beta) · [License](LICENSE.md#english)
+[Install 0.9.0](#галерея--gallery) · [What’s new in the 0.9.5 beta](#version-095-beta) · [License](LICENSE.md#english)
 
 ### Set up your feed
 
@@ -232,9 +242,19 @@ Open an album in a wide window to see albums on the left and photos on the right
 
 **Already using Gallery+?** In version 0.8.8 or later, go to Settings → About → Check for updates. If an update is available, tap Update. Gallery+ verifies the file and its signature, then Android asks you to confirm installation. You don’t need to uninstall Gallery+.
 
-### Version 0.9.4 beta
+### Version 0.9.5 beta
 
-In the [Gallery+ 0.9.4 beta](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.4), hidden folders look like regular albums. You see only names and locks until you unlock a folder. **Install the update over your current version.** Uninstalling the app can cut off access to encrypted files.
+The [Gallery+ 0.9.5 beta](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.5) lets you recover a hidden folder on another phone or tablet even if you lose the original device. **Install over your current version.** Keep Gallery+ installed and do not clear its data. Try it with a few test photos first.
+
+**How to prepare for recovery**
+
+1. Open a hidden folder, tap the gear and choose Backup and recovery. You need a folder password of at least 12 characters. Export is unavailable with a PIN.
+2. Save the **.gpr** recovery file separately from your data and password. For a local folder, also save the **.gpb** encrypted backup off the device. For an external folder, keep the drive.
+3. On another device running 0.9.5, open the hidden section and tap Restore access. Choose the backup or the folder on the drive, select the recovery file and enter the password. Check your photos and videos before removing any originals.
+
+Anyone with the recovery file, password and encrypted data can open the folder without the old device or its biometrics. Update the .gpb backup after adding files. Create both files again after changing your password.
+
+**If other apps still show your photos**, open the hidden folder and tap the gear → Check for public copies. Gallery+ compares the contents of accessible photos and videos. The check never deletes files. It may miss edited, cloud-only or inaccessible copies.
 
 **Share from a hidden folder**
 
@@ -252,7 +272,7 @@ Keep Gallery+ open during preparation. You need free space on the device for tem
 3. Name the folder. Choose a **4-digit PIN** or a **password of 12 or more characters**. Enter it twice and confirm. The hidden section shows names before you unlock a folder. Each folder has its own password or PIN.
 4. To change how you unlock a local folder, open it and go to Folder settings → Change password or PIN. You need the current password or PIN. Folder settings also let you rename or delete a folder. Your original local folder appears as Private folder.
 
-A PIN is quicker to enter but easier to guess. After five failed attempts, you must wait before trying again. An external folder uses the same password or PIN on all trusted devices. The name you choose is local to this device.
+A PIN is quicker to enter but easier to guess. After five failed attempts, you must wait before trying again. An external folder uses the same password or PIN on all trusted devices. When Gallery+ creates a new folder on a drive, it assigns a random directory name and encrypts the album title on the drive. Existing directory names remain visible in file managers.
 
 **Move files between encrypted folders**
 
@@ -278,9 +298,9 @@ Encrypted folders and beta updates are off by default.
 4. Choose or enter the folder password or PIN. Confirm **permanent deletion of the originals** once for the whole selection. Gallery+ verifies each encrypted copy before deleting the original. Android may ask for additional permissions.
 
 - **On this device**, a separate password or PIN and a hardware-backed key protect the folder. You can add biometrics as a second step. Restore your files before uninstalling Gallery+ or clearing its data.
-- **On an external drive**, encrypted files stay on the drive. To open them on another device, use any trusted device to approve the new one by QR code in advance. You’ll still need the folder password or PIN.
+- **On an external drive**, encrypted files stay on the drive. Any trusted device can approve another by QR code. You’ll still need the folder password or PIN. A recovery file and a long password also let you restore access without a QR code.
 
-If you forget the password or PIN or lose all trusted devices, you cannot recover the files. Read the guide in Settings → About → Encrypted folders before you start.
+If you lose all trusted devices, you will need the backup you prepared in advance or the recovery file for the drive. You cannot reset the backup password. Read the guide in Settings → About → Encrypted folders before you start.
 
 **View and restore files**
 
@@ -294,7 +314,7 @@ Keep Gallery+ open and your drive connected. You can see how many files are read
 **How to get the beta**
 
 - On 0.9.1 through 0.9.4, turn on Settings → About → Get beta updates, then tap Check for updates.
-- On 0.9.0 or earlier, download **GalleryPlus-0.9.4.apk** from the [release page](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.4) and install it over the existing version. Keep Gallery+ installed.
+- On 0.9.0 or earlier, download **GalleryPlus-0.9.5.apk** from the [release page](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.5) and install it over the existing version. Keep Gallery+ installed.
 
 Turning off beta updates keeps your installed version until a newer stable release is available.
 
