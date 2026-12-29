@@ -1,14 +1,14 @@
 # Галерея+ · Gallery+
 
-**Бесплатная галерея для Android 10 и новее** · [English](#english) · [Что нового](#что-нового-в-0982) · [Отзывы](#обратная-связь)
+**Бесплатная галерея для Android 10 и новее** · [English](#english) · [Что нового](#что-нового-в-0984) · [Отзывы](#обратная-связь)
 
 Снимки с последних выходных лежат на смартфоне, а семейный архив за десять лет — на внешнем диске. «Галерея+» показывает их в одной ленте. Подключите накопитель и выберите нужные папки. Копировать весь архив на устройство не придётся.
 
 <p align="center">
-  <a href="https://github.com/KapOrlov/GalleryPlus/releases/download/v0.9.8.2/GalleryPlus-0.9.8.2.apk"><img src="images/install.png" width="232" alt="Установить Галерею+ для Android · Install Gallery+ for Android"></a>
+  <a href="https://github.com/KapOrlov/GalleryPlus/releases/download/v0.9.8.4/GalleryPlus-0.9.8.4.apk"><img src="images/install.png" width="232" alt="Установить Галерею+ для Android · Install Gallery+ for Android"></a>
 </p>
 
-<p align="center"><strong>Стабильная версия 0.9.8.2</strong> · <a href="#установка-и-обновления">Как установить</a> · <a href="https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.8.2">О выпуске</a></p>
+<p align="center"><strong>Стабильная версия 0.9.8.4</strong> · <a href="#установка-и-обновления">Как установить</a> · <a href="https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.8.4">О выпуске</a></p>
 
 Все функции бесплатны. В разделе [«Зашифрованные папки»](#зашифрованные-папки) можно сохранить ключи для нового телефона или дать гостю временный доступ к одному альбому.
 
@@ -50,15 +50,17 @@
 
 </details>
 
-## Что нового в 0.9.8.2
+## Что нового в 0.9.8.4
 
-**Обзор 0.9.0–0.9.8.2.** Найдите нужную секунду на ленте кадров и настройте скорость видео от 0,2× до 5×. В личных альбомах выделяйте снимки одним движением, скрывайте и восстанавливайте их группами. Удерживайте папку, чтобы перенести весь альбом на другой накопитель с сохранением шифрования.
+**Теперь можно поделиться целым альбомом с внешнего диска.** Сохраните зашифрованную копию одним файлом и отправьте её близким. Вы сами решаете, разрешить ли просмотр на время или оставить получателю собственную копию. Подключать ваш диск к его устройству не нужно.
+
+**Возможности серии 0.9.** Увеличивайте нужный фрагмент снимка, листайте фотографии и видео по ленте эскизов, выбирайте скорость воспроизведения от 0,2× до 5×. В скрытых альбомах можно выделять снимки одним движением, скрывать и восстанавливать их группами или перенести целую папку на другой накопитель с сохранением шифрования.
 
 **Ключи и доступ.** В настройках включите «Зашифрованные папки» и удерживайте эту строку. Здесь можно выгрузить ключи для переезда на другой телефон, загрузить их из файла или открыть гостю одну папку по QR на срок от 30 минут до 7 дней.
 
-> **Если у вас есть внутренние папки, заново сохраните оба файла.** В 0.9.8.1 ключ с отдельным паролем мог не открыть резервную копию. Обновите приложение на исходном устройстве до 0.9.8.2 или новее. Ещё раз выгрузите ключи **.gpr** и сохраните для каждой внутренней папки новую копию **.gpb**. Оставьте прежние файлы и пароли. Перед удалением оригиналов, переустановкой или очисткой данных проверьте восстановление на другом устройстве. Совместимые старые пары по-прежнему работают. Для внешних папок повторная выгрузка не нужна.
+> **Если вы создавали резервные копии внутренних папок в 0.9.8.1, заново сохраните оба файла.** В 0.9.8.1 ключ с отдельным паролем мог не открыть резервную копию. Обновите приложение на исходном устройстве до 0.9.8.2 или новее. Ещё раз выгрузите ключи **.gpr** и сохраните для каждой внутренней папки новую копию **.gpb**. Оставьте прежние файлы и пароли. Перед удалением оригиналов, переустановкой или очисткой данных проверьте восстановление на другом устройстве. Совместимые старые пары по-прежнему работают. Для внешних папок повторная выгрузка не нужна.
 
-[Описание стабильного выпуска](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.8.2) · [История версий](https://github.com/KapOrlov/GalleryPlus/releases)
+[Описание стабильного выпуска](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.8.4) · [История версий](https://github.com/KapOrlov/GalleryPlus/releases)
 
 ## Зашифрованные папки
 
@@ -98,6 +100,21 @@
 </details>
 
 <details>
+<summary><strong>Как передать альбом с внешнего диска одним файлом</strong></summary>
+
+Обоим участникам нужна «Галерея+» 0.9.8.4 или новее. Чтобы открыть **Ключи и доступ**, включите «Зашифрованные папки» в настройках и удерживайте эту строку.
+
+1. **Владелец** подключает диск и открывает зашифрованную папку. В меню **Настройки папки → Передать папку одним файлом** выбирает **Сохранить зашифрованную копию**. Сохраните файл вне исходной папки. Для него понадобится место на весь альбом.
+2. Когда появится надпись **Копия проверена**, нажмите **Отправить файл** или передайте файл другим способом. Оставьте окончание **.gpb.bin**, чтобы проводник смог предложить «Галерею+». Распаковывать файл не нужно.
+3. **Получатель** открывает файл в «Галерее+». Если проводник её не предлагает, выберите **Ключи и доступ → Открыть копию папки**. Покажите владельцу QR-код или нажмите **Отправить** и выберите его в мессенджере. После создания запроса есть 10 минут, чтобы принять ответ.
+4. **Владелец** открывает **Ключи и доступ → Вставить запрос или ответ**. Для сканирования кода рядом с получателем выберите **Передать по QR → Выдать доступ**. Укажите срок и исходную папку на подключённом диске. Сверьте восемь цифр с получателем. Если они совпали, задайте отдельный пароль передачи длиной от 12 знаков и подтвердите вход в папку. Покажите или отправьте ответ. Пароль сообщите отдельно.
+5. **Получатель** нажимает **Сканировать ответ** или **Вставить ответ**, подтверждает приём и выбирает **Открыть копию**. Затем вводит пароль передачи. Вернуться к запросу можно через **Ключи и доступ → Ожидается ответ**.
+
+Временный доступ позволяет только смотреть файлы на одном устройстве. Он действует от 30 минут до 7 дней и прекращается при перезагрузке. При постоянном доступе получатель может восстановить отдельную папку на своём устройстве. Отозвать её нельзя. Разрешение действует только для этой копии. Новые снимки на исходном диске в неё не попадут.
+
+</details>
+
+<details>
 <summary><strong>Как дать доступ по QR и открыть папку на втором устройстве</strong></summary>
 
 Подготовьте диск или свежую копию .gpb из версии 0.9.8.2 или новее. На обоих устройствах откройте **Ключи и доступ → Передать по QR**. Если Android запросит доступ к камере, разрешите его и снова откройте этот пункт.
@@ -125,11 +142,11 @@
 
 ## Установка и обновления
 
-Нажмите зелёную кнопку «Установить» вверху страницы или [скачайте APK напрямую](https://github.com/KapOrlov/GalleryPlus/releases/download/v0.9.8.2/GalleryPlus-0.9.8.2.apk). Откройте скачанный файл и подтвердите установку. Если Android запросит разрешение на установку из этого источника, после установки его можно отозвать.
+Нажмите зелёную кнопку «Установить» вверху страницы или [скачайте APK напрямую](https://github.com/KapOrlov/GalleryPlus/releases/download/v0.9.8.4/GalleryPlus-0.9.8.4.apk). Откройте скачанный файл и подтвердите установку. Если Android запросит разрешение на установку из этого источника, после установки его можно отозвать.
 
 **Обновляйте поверх текущей версии.** Удаление приложения или очистка его данных могут лишить вас доступа к зашифрованным файлам.
 
-- По кнопке на этой странице или через встроенную проверку в 0.9.8 и 0.9.8.1 вы сразу получите 0.9.8.2.
+- Кнопка на этой странице скачивает 0.9.8.4. В версиях от 0.9.8 до 0.9.8.3 это обновление можно установить за один шаг через «Настройки → О приложении → Проверить обновления».
 - В более ранних версиях встроенная проверка сначала предложит переходную версию 0.9.8. После её установки откройте «Настройки → О приложении» и ещё раз нажмите «Проверить обновления».
 - Стабильные обновления доступны всем. Переключатель «Получать бета-версии» нужен только для раннего доступа к новым функциям.
 
@@ -149,7 +166,7 @@
 
 ## English
 
-**Gallery+ is free for Android 10 and later.** · [Русский](#галерея--gallery) · [Download stable 0.9.8.2](https://github.com/KapOrlov/GalleryPlus/releases/download/v0.9.8.2/GalleryPlus-0.9.8.2.apk) · [Release notes](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.8.2)
+**Gallery+ is free for Android 10 and later.** · [Русский](#галерея--gallery) · [Download stable 0.9.8.4](https://github.com/KapOrlov/GalleryPlus/releases/download/v0.9.8.4/GalleryPlus-0.9.8.4.apk) · [Release notes](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.8.4)
 
 Your recent photos might be on your phone and years of family videos on an external drive. Gallery+ brings them into one timeline. Connect the drive and choose the folders you want to see. You can browse the archive without copying it to your device.
 
@@ -183,15 +200,17 @@ Copying leaves the originals in place. When moving files between drives, Gallery
 
 </details>
 
-### What’s new in 0.9.8.2
+### What’s new in 0.9.8.4
 
-**Highlights from 0.9.0–0.9.8.2.** Find a moment on the filmstrip and play videos at 0.2× to 5× speed. Swipe to select files in private albums, then hide or restore a batch. Press and hold a folder to move the whole album to another drive while keeping it encrypted.
+**Share an entire album from an external drive.** Save an encrypted copy as one file and send it to someone you trust. Let them view the album for a limited time or keep their own copy. They can open it without connecting your drive to their device.
+
+**Highlights from the 0.9 series.** Zoom in on a detail, browse the filmstrip and play videos at 0.2× to 5× speed. Swipe to select files in private albums, hide or restore a group of files, or move an entire folder to another drive while keeping it encrypted.
 
 **Keys and access.** In Settings, turn on Encrypted folders and press and hold that row. Export keys before moving to a new phone, import them from a file or use QR codes to let a guest view one folder for 30 minutes to 7 days.
 
-> **If you have on-device folders, recreate both files.** In 0.9.8.1, a key with a separate password could fail to open its backup. Update Gallery+ on the original device to 0.9.8.2 or later. Export fresh **.gpr** keys and save a new **.gpb** backup for each on-device folder. Keep the previous files and passwords. Verify recovery on another device before deleting originals, reinstalling or clearing app data. Earlier matching pairs still work. External folders need no new export.
+> **If you backed up on-device folders in 0.9.8.1, recreate both files.** In 0.9.8.1, a key with a separate password could fail to open its backup. Update Gallery+ on the original device to 0.9.8.2 or later. Export fresh **.gpr** keys and save a new **.gpb** backup for each on-device folder. Keep the previous files and passwords. Verify recovery on another device before deleting originals, reinstalling or clearing app data. Earlier matching pairs still work. External folders need no new export.
 
-[Stable release notes](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.8.2) · [Release history](https://github.com/KapOrlov/GalleryPlus/releases)
+[Stable release notes](https://github.com/KapOrlov/GalleryPlus/releases/tag/v0.9.8.4) · [Release history](https://github.com/KapOrlov/GalleryPlus/releases)
 
 ### Encrypted folders
 
@@ -231,6 +250,21 @@ Refresh each .gpb backup when the contents change. When changing the password or
 </details>
 
 <details>
+<summary><strong>Send an album from an external drive as one file</strong></summary>
+
+Both people need Gallery+ 0.9.8.4 or later. To open **Keys and access**, turn on Encrypted folders in Settings, then press and hold that row.
+
+1. **Owner** — connect the drive and unlock the encrypted folder. Choose **Folder settings → Share folder as one file → Save encrypted copy**. Pick a location outside the original folder with enough space for the whole album.
+2. When you see **Backup verified**, tap **Send file** or transfer the file another way. Keep the **.gpb.bin** ending so the file manager can offer Gallery+. There is nothing to unpack.
+3. **Recipient** — open the file in Gallery+. If your file manager does not offer Gallery+, choose **Keys and access → Open folder backup**. Show the QR code to the owner or tap **Send** and choose the owner in a messaging app. You have 10 minutes from the time the request appears to accept the reply.
+4. **Owner** — open **Keys and access → Paste request or reply**. If you are together, choose **Share by QR → Grant access** to scan the request. Select the duration and the original folder on the connected drive. Compare all eight digits with the recipient. If they match, set a separate transfer password of at least 12 characters and unlock the folder. Show or send the reply. Give the recipient the password separately.
+5. **Recipient** — tap **Scan reply** or **Paste reply**, accept it and choose **Open copy**. Enter the transfer password. Return to a pending request through **Keys and access → Awaiting reply**.
+
+Temporary access allows viewing on one device for 30 minutes to 7 days and ends on reboot. Permanent access lets the recipient restore an independent folder on their device. You cannot revoke that copy. Approval applies only to this snapshot. Photos you add later stay on the original drive.
+
+</details>
+
+<details>
 <summary><strong>Grant access by QR code and open a folder on a second device</strong></summary>
 
 Have the drive or a fresh .gpb backup from version 0.9.8.2 or later ready. On both devices, open **Keys and access → Share by QR**. If Android asks for camera access, grant it and open the menu again.
@@ -258,11 +292,11 @@ Preparing encrypted temporary copies requires free space. The folder locks befor
 
 ### Installation and updates
 
-Use the green install button above or [download the APK directly](https://github.com/KapOrlov/GalleryPlus/releases/download/v0.9.8.2/GalleryPlus-0.9.8.2.apk). Open the file and confirm installation. If Android asks for permission to install from this source, you can revoke it afterwards.
+Use the green install button above or [download the APK directly](https://github.com/KapOrlov/GalleryPlus/releases/download/v0.9.8.4/GalleryPlus-0.9.8.4.apk). Open the file and confirm installation. If Android asks for permission to install from this source, you can revoke it afterwards.
 
 **Install updates over your current version.** Uninstalling or clearing app data can cut off access to encrypted files.
 
-- The button on this page and the in-app updater in versions 0.9.8 and 0.9.8.1 take you directly to 0.9.8.2.
+- The button on this page downloads 0.9.8.4. If you have 0.9.8 through 0.9.8.3, go to Settings → About → Check for updates to install it in one step.
 - Earlier in-app updaters offer 0.9.8 first. Install it, then go to Settings → About → Check for updates once more.
 - Everyone receives stable updates. Turn on Get beta updates only if you want to try new features early.
 
